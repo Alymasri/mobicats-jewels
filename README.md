@@ -35,7 +35,7 @@ npm run build
 npm run preview
 ```
 
-The production build is a static site in `dist/` and can be served from any web host at the domain root. The included Wrangler configuration describes the Mobicat deployment.
+The production build is a static site in `dist/` and can be served from any web host at the domain root. Cloudflare Workers Builds runs `npm run build` and `npx wrangler deploy` on pushes to `main`. The deployment uses `wrangler.jsonc` to publish the viewer and the share-preview Worker at [jewels.mobicat.club](https://jewels.mobicat.club/). Preview builds are disabled.
 
 ## Rendering
 
