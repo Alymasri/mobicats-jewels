@@ -78,15 +78,15 @@ export function cutMaterial(mesh, center, probe) {
       }
       // Compute a fixed footprint per optical ray. Derivatives across a facet
       // discontinuity would average unrelated directions into a dark rim.
-      vec3 lightAt(vec3 d){
+      vec3 lightAt(vec3 d,vec3 cameraDirection){
         vec3 world=normalize(worldAxes*d);
-        float cameraFlag=smoothstep(.86,.975,dot(world,normalize(worldAxes*(localEye-pObject))));
+        float cameraFlag=smoothstep(.86,.975,dot(world,cameraDirection));
         return textureLod(probe,world,.35).rgb*(1.-.87*cameraFlag);
       }
-      float transport(vec3 incident,vec3 entryNormal,float ior,vec4 depth,vec3 channel){
-        float c=clamp(-dot(incident,entryNormal),0.,1.);
-        float reflected=fresnel(c,1.,ior);
-        float result=reflected*dot(lightAt(reflect(incident,entryNormal)),channel);
+      float transport(vec3 incident,vec3 entryNormal,vec3 cameraDirection,float entryCosine,
+                      float frontLight,float ior,vec4 depth,vec3 channel){
+        float reflected=fresnel(entryCosine,1.,ior);
+        float result=reflected*frontLight;
         float throughput=1.-reflected, pathMm=0.;
         vec3 dir=refract(incident,entryNormal,1./ior), p=pObject;
         for(int step=0;step<PATH_LIMIT;step++){
@@ -101,20 +101,27 @@ export function cutMaterial(mesh, center, probe) {
           reflected=fresnel(cosine,ior,1.);
           if(reflected<.99999){
             vec3 exitDir=refract(dir,-n,ior);
-            result+=surviving*(1.-reflected)*dot(lightAt(exitDir),channel);
+            result+=surviving*(1.-reflected)*dot(lightAt(exitDir,cameraDirection),channel);
           }
           throughput*=reflected;
           if(surviving*reflected<.002)return result;
           dir=reflect(dir,n);
         }
-        return result+throughput*.32*exp(-dot(depth,pathWeights(pathMm+mmPerUnit*2.5)))*dot(lightAt(dir),channel);
+        return result+throughput*.32*exp(-dot(depth,pathWeights(pathMm+mmPerUnit*2.5)))*dot(lightAt(dir,cameraDirection),channel);
       }
       void main(){
         vec3 n=normalize(facet),incident=normalize(pObject-localEye);
+        vec3 cameraDirection=normalize(worldAxes*(localEye-pObject));
+        float entryCosine=clamp(-dot(incident,n),0.,1.);
+        // The front reflection has one direction for all wavelengths.
+        vec3 frontLight=lightAt(reflect(incident,n),cameraDirection);
         vec3 result=vec3(
-          transport(incident,n,indices.r,vec4(density[0].r,density[1].r,density[2].r,density[3].r),vec3(1,0,0)),
-          transport(incident,n,indices.g,vec4(density[0].g,density[1].g,density[2].g,density[3].g),vec3(0,1,0)),
-          transport(incident,n,indices.b,vec4(density[0].b,density[1].b,density[2].b,density[3].b),vec3(0,0,1)));
+          transport(incident,n,cameraDirection,entryCosine,frontLight.r,indices.r,
+                    vec4(density[0].r,density[1].r,density[2].r,density[3].r),vec3(1,0,0)),
+          transport(incident,n,cameraDirection,entryCosine,frontLight.g,indices.g,
+                    vec4(density[0].g,density[1].g,density[2].g,density[3].g),vec3(0,1,0)),
+          transport(incident,n,cameraDirection,entryCosine,frontLight.b,indices.b,
+                    vec4(density[0].b,density[1].b,density[2].b,density[3].b),vec3(0,0,1)));
         gl_FragColor=vec4(result,1.);
         #include <tonemapping_fragment>
         #include <colorspace_fragment>
@@ -154,7 +161,7 @@ export class Lens {
       depthTexture: new T.DepthTexture(1, 1, T.UnsignedIntType),
     });
     this.preview = new T.WebGLRenderTarget(1, 1, { type, depthBuffer: false });
-    this.bokeh = new T.ShaderMaterial({
+    const bokeh = {
       vertexShader,
       toneMapped: false,
       depthTest: false,
@@ -176,8 +183,8 @@ export class Lens {
           if(reach<.55){gl_FragColor=vec4(sharp,1.);return;}
           vec3 sum=sharp;float weights=1.;
           vec2 axis=vec2(1.,0.);
-          for(int i=0;i<24;i++){
-            float distance=reach*sqrt((float(i)+.5)/24.);
+          for(int i=0;i<BOKEH_TAPS;i++){
+            float distance=reach*sqrt((float(i)+.5)/float(BOKEH_TAPS));
             vec2 uv=uv0+px*axis*distance;
             float r=radius(uv);
             float w=smoothstep(distance-.8,distance+.8,abs(r));
@@ -188,6 +195,14 @@ export class Lens {
           }
           gl_FragColor=vec4(mix(sharp,sum/weights,smoothstep(.55,1.4,reach)),1.);
         }`,
+    };
+    this.bokeh = new T.ShaderMaterial({
+      ...bokeh,
+      defines: { BOKEH_TAPS: 24 },
+    });
+    this.motionBokeh = new T.ShaderMaterial({
+      ...bokeh,
+      defines: { BOKEH_TAPS: 12 },
     });
     this.add = new T.ShaderMaterial({
       vertexShader,
@@ -347,22 +362,23 @@ export class Lens {
     r.setRenderTarget(null);
     r.render(this.scene, this.ortho);
   }
-  drawPreview(scene, focus, aperture) {
+  drawPreview(scene, focus, aperture, interactive) {
     const r = this.renderer,
       c = this.camera;
+    const bokeh = interactive ? this.motionBokeh : this.bokeh;
     this.size.multiplyScalar(0.85).floor();
     this.size.set(Math.max(1, this.size.x), Math.max(1, this.size.y));
     this.previewView.setSize(this.size.x, this.size.y);
     this.preview.setSize(this.size.x, this.size.y);
     const scale =
       aperture * 0.72 * c.projectionMatrix.elements[5] * this.size.y * 0.5;
-    this.bokeh.uniforms.coc.value.set(
+    bokeh.uniforms.coc.value.set(
       scale * (1 / c.far - 1 / c.near),
       scale * (1 / c.near - 1 / Math.max(c.near, focus)),
     );
     r.setRenderTarget(this.previewView);
     r.render(scene, c);
-    this.quad.material = this.bokeh;
+    this.quad.material = bokeh;
     r.setRenderTarget(this.preview);
     r.render(this.scene, this.ortho);
     this.present(this.preview.texture, 1, true);
@@ -383,7 +399,7 @@ export class Lens {
       this.size.multiplyScalar(scale).floor().max(this.minimumSize);
     }
     if (aperture && (interactive || !this.float || !this.previewReady)) {
-      this.drawPreview(scene, focus, aperture);
+      this.drawPreview(scene, focus, aperture, interactive);
       this.previewReady = !interactive;
       return !interactive && this.float;
     }

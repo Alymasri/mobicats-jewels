@@ -72,12 +72,17 @@ void main(){
     deposit(p,reflect(d,n),power*front,0.,true);
     d=refract(d,n,1./ior);float lengthMm=0.;
     for(int k=0;k<40;k++){
-        float best=1.e12;int side=-1;
+        float bestNum=1.e12,bestDen=1.;int side=-1;
         for(int j=0;j<faceCount;j++){
             vec4 f=planes[j];float den=dot(d,f.xyz);if(den<.000001)continue;
-            float dist=(f.w-dot(p,f.xyz))/den;if(dist>.00008&&dist<best){side=j;best=dist;}
+            float num=f.w-dot(p,f.xyz);
+            // Compare positive ratios and divide only for the winning facet.
+            if(num>.00008*den&&num*bestDen<bestNum*den){
+                side=j;bestNum=num;bestDen=den;
+            }
         }
         if(side<0)break;
+        float best=bestNum/bestDen;
         p+=d*best;lengthMm+=best;n=planes[side].xyz;c=clamp(dot(d,n),0.,1.);
         float cosine2=1.-ior*ior*(1.-c*c);
         if(cosine2>0.&&random01()>fresnel(c,sqrt(cosine2),ior,1.)){
