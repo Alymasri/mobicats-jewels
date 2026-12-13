@@ -1,14 +1,13 @@
 import * as T from "three";
+import { indexAt } from "./beam-trace.js";
 import { facetUniforms, exitQuery } from "./facet-grid.js";
 import { densities, pathWeights } from "./caustics.js";
 
 // A rasterized front facet seeds a bounded path in the stone's own coordinate system.
 // The local reflection probe contains the actual setting, shank and studio lights.
 export function setStoneOptics(material, gem) {
-  const b = gem.dispersion / (1 / 0.4308 ** 2 - 1 / 0.6867 ** 2);
-  const indices = [0.61, 0.55, 0.46].map(
-    (w) => gem.ior + b * (1 / w ** 2 - 1 / 0.5893 ** 2),
-  );
+  material.userData.gem = gem;
+  const indices = [0.61, 0.55, 0.46].map((w) => indexAt(gem, w));
   material.uniforms.indices.value.fromArray(indices);
   material.uniforms.density.value = densities(gem);
 }

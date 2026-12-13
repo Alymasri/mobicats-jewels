@@ -161,7 +161,7 @@ export class JewelryStudio {
     this.scene.add(this.key, this.key.target);
     this.emptyFloor = new T.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1);
     this.emptyFloor.needsUpdate = true;
-    this.causticMap = new CausticMap(this.renderer);
+    this.causticMap = new CausticMap(this.renderer, !compactGPU);
     this.floorUniforms = {
       mask: { value: this.emptyFloor },
       causticMap: { value: this.causticMap.target.texture },
@@ -437,6 +437,7 @@ export class JewelryStudio {
       .getWorldPosition(new T.Vector3())
       .sub(this.assembly.position);
     const u = this.causticMap.uniforms;
+    if (this.causticMap.live) this.causticMap.live.metalDirty = true;
     u.centerScale.value = scale;
     u.nativeAnchor.value.set(0.5 + baseAnchor.x / 58, 0.5 + baseAnchor.z / 58);
     u.centerAnchor.value.set(0.5 + anchor.x / 58, 0.5 + anchor.z / 58);
@@ -847,7 +848,7 @@ export class JewelryStudio {
     const dt = now - this.lastTime;
     this.lastTime = now;
     this.controls.autoRotate = this.state.spin && !this.snapshot;
-    this.causticMap.update();
+    this.causticMap.update(this);
     const changed =
       !this.snapshot && this.controls.update(Math.min(dt / 1000, 0.06));
     if (

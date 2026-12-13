@@ -1,4 +1,5 @@
 import * as T from "three";
+import { LiveCaustics } from "./live-caustics.js";
 
 // D65 optical-density samples from the spectral catalog, indexed by path length in mm.
 export const pathWeights = `
@@ -21,7 +22,13 @@ export function densities(gem) {
 }
 
 export class CausticMap {
-  constructor(renderer) {
+  constructor(renderer, desktop) {
+    const mode = new URLSearchParams(location.search).get("caustics");
+    if (
+      (mode === "live" || (desktop && mode !== "baked")) &&
+      renderer.extensions.has("EXT_color_buffer_float")
+    )
+      this.live = new LiveCaustics(pathWeights);
     this.renderer = renderer;
     this.target = new T.WebGLRenderTarget(512, 512, {
       depthBuffer: false,
@@ -30,6 +37,8 @@ export class CausticMap {
         : T.UnsignedByteType,
     });
     this.uniforms = {
+      beams: { value: this.live?.target.texture ?? null },
+      liveRoles: { value: 0 },
       atlas: { value: null },
       roles: { value: 1 },
       sector: { value: 0 },
@@ -48,7 +57,7 @@ export class CausticMap {
       toneMapped: false,
       vertexShader:
         "varying vec2 uv0;void main(){uv0=uv;gl_Position=vec4(position.xy,0.,1.);}",
-      fragmentShader: `varying vec2 uv0;uniform sampler2D atlas;uniform float roles,sector,gain;uniform vec2 family,nativeAnchor,centerAnchor;uniform float centerScale;uniform vec3 sourceTint,density[8];
+      fragmentShader: `varying vec2 uv0;uniform sampler2D atlas,beams;uniform int liveRoles;uniform float roles,sector,gain;uniform vec2 family,nativeAnchor,centerAnchor;uniform float centerScale;uniform vec3 sourceTint,density[8];
       ${pathWeights}
       vec3 sampleLight(float angle,float ior,int role){
         vec2 tile=vec2(3.*ior+mod(angle,3.),3.*float(role)+floor(angle/3.));
@@ -61,12 +70,23 @@ export class CausticMap {
         return energy.x+energy.y*exp(-max(opticalDepth,vec3(0.)));
       }
       vec3 illuminate(float ior,int role){
+        if(role<liveRoles)return 1.2*sampleLight(8.,ior,role);
         vec3 key=mix(sampleLight(floor(sector),ior,role),sampleLight(mod(floor(sector)+1.,8.),ior,role),fract(sector));
         return 1.2*sampleLight(8.,ior,role)+gain*sourceTint*key;
       }
       void main(){
         vec3 light=mix(illuminate(0.,0),illuminate(1.,0),family.x);
         if(roles>1.5) light+=mix(illuminate(0.,1),illuminate(1.,1),family.y);
+        if(liveRoles>0){
+          // 2x2 subpixels per texel. The approximate key cone opens
+          // with distance from the center seat, filtered in linear light.
+          float radius=length(uv0-centerAnchor)*.012;
+          float lod=max(0.,log2(max(1.,1024.*radius)));
+          vec2 d=vec2(.5,-.5)*max(radius,1./1024.);
+          vec3 sum=textureLod(beams,uv0+d.xx,lod).rgb+textureLod(beams,uv0+d.xy,lod).rgb
+                  +textureLod(beams,uv0+d.yx,lod).rgb+textureLod(beams,uv0+d.yy,lod).rgb;
+          light+=gain*sourceTint*sum*.25;
+        }
         // Log packing also preserves caustic peaks on normalized render targets.
         gl_FragColor=vec4(log2(1.+light)/8.,1.);
       }`,
@@ -104,11 +124,16 @@ export class CausticMap {
     );
     this.dirty = true;
   }
-  update() {
+  update(studio) {
     if (!this.dirty || !this.uniforms.atlas.value) return;
-    this.renderer.setRenderTarget(this.target);
-    this.renderer.render(this.scene, this.camera);
-    this.renderer.setRenderTarget(null);
-    this.dirty = false;
+    const previous = this.renderer.getRenderTarget();
+    try {
+      this.uniforms.liveRoles.value = this.live?.update(studio) ?? 0;
+      this.renderer.setRenderTarget(this.target);
+      this.renderer.render(this.scene, this.camera);
+      this.dirty = false;
+    } finally {
+      this.renderer.setRenderTarget(previous);
+    }
   }
 }
