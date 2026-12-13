@@ -234,6 +234,15 @@ export class LiveCaustics {
     this.tracer = new BeamTracer();
     this.patches = [];
   }
+  dispose() {
+    this.heights.dispose();
+    this.height.dispose();
+    this.target.dispose();
+    for (const { mesh } of this.patches) {
+      mesh.geometry.dispose();
+      mesh.material.dispose();
+    }
+  }
   prepare({ assembly, key, ground, stones }) {
     assembly.updateWorldMatrix(true, true);
     const origin = assembly.position;

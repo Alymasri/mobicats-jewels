@@ -511,6 +511,18 @@ function bind() {
     panel("band-panel");
   };
   $("library-open").onclick = () => togglePanel("library");
+  const toggle = $("live-caustics");
+  const map = studio.causticMap;
+  toggle.disabled = !map.supported;
+  if (toggle.disabled)
+    $("caustics-hint").textContent = "Unavailable on this device";
+  toggle.checked = map.supported &&
+    new URLSearchParams(location.search).get("caustics") === "live";
+  map.setLive(toggle.checked);
+  toggle.onchange = () => {
+    map.setLive(toggle.checked);
+    studio.invalidate(true);
+  };
   $("light-toggle").onclick = () => togglePanel("light-panel");
   $("lens-toggle").onclick = () => togglePanel("lens-panel");
   for (const el of document.querySelectorAll("[data-close]"))

@@ -19,7 +19,7 @@ The [reverse caustics discussion](https://www.reddit.com/r/GraphicsProgramming/c
 
 ## Limits and checks
 
-- Live transport runs by default on non-compact devices with floating-point color targets. The live query overrides the compact preference. Unsupported devices use the original atlas.
+- The baked atlas is the default. Turn on **Lighting → Live caustics** or load the live URL to opt in on devices with floating-point color targets. Switching off frees the live buffers and restores the atlas. The choice is local to this page.
 - Up to three visible stones receive individual live key paths. Larger sets use the live center and baked accents. All modes retain the ambient fill and contact mask. The visible gem shader still uses its original three indices.
 - This is single-stone transport. It omits paths through a second stone, inter-stone shadowing, and reflected light from metal. The source width and RGB band weights are approximations. The metal mask covers 36 × 36 × 16 mm at 512 × 512 × 64 cells. Thin details can leak or overblock light.
 - The tracer limits internal hits to seven for the center and five for accents. Small flux cutoffs bound the work. Weak highlights may disappear at a threshold. The result is deterministic but does not guarantee physical convergence.

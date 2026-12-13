@@ -161,7 +161,7 @@ export class JewelryStudio {
     this.scene.add(this.key, this.key.target);
     this.emptyFloor = new T.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1);
     this.emptyFloor.needsUpdate = true;
-    this.causticMap = new CausticMap(this.renderer, !compactGPU);
+    this.causticMap = new CausticMap(this.renderer);
     this.floorUniforms = {
       mask: { value: this.emptyFloor },
       causticMap: { value: this.causticMap.target.texture },

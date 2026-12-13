@@ -22,13 +22,9 @@ export function densities(gem) {
 }
 
 export class CausticMap {
-  constructor(renderer, desktop) {
-    const mode = new URLSearchParams(location.search).get("caustics");
-    if (
-      (mode === "live" || (desktop && mode !== "baked")) &&
-      renderer.extensions.has("EXT_color_buffer_float")
-    )
-      this.live = new LiveCaustics(pathWeights);
+  constructor(renderer) {
+    this.supported = renderer.extensions.has("EXT_color_buffer_float");
+    this.live = null;
     this.renderer = renderer;
     this.target = new T.WebGLRenderTarget(512, 512, {
       depthBuffer: false,
@@ -37,7 +33,7 @@ export class CausticMap {
         : T.UnsignedByteType,
     });
     this.uniforms = {
-      beams: { value: this.live?.target.texture ?? null },
+      beams: { value: null },
       liveRoles: { value: 0 },
       atlas: { value: null },
       roles: { value: 1 },
@@ -94,6 +90,13 @@ export class CausticMap {
     this.scene = new T.Scene();
     this.scene.add(new T.Mesh(new T.PlaneGeometry(2, 2), material));
     this.camera = new T.Camera();
+  }
+  setLive(enabled) {
+    if (!this.supported || enabled === Boolean(this.live)) return;
+    this.live?.dispose();
+    this.live = enabled ? new LiveCaustics(pathWeights) : null;
+    this.uniforms.beams.value = this.live?.target.texture ?? null;
+    this.dirty = true;
   }
   setGems(gems, accents = []) {
     // Floor transport has a shared accent atlas. Mix transmission by stone area

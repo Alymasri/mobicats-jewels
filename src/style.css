@@ -1495,3 +1495,50 @@ input[type="range"] {
 #edit-pave[hidden] {
   display: none;
 }
+
+.caustics-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  margin-top: 10px;
+  border-block: 1px solid var(--line);
+  font-size: 12px;
+  cursor: pointer;
+}
+.caustics-row small {
+  display: block;
+  color: var(--sub);
+  margin-top: 3px;
+}
+#live-caustics {
+  appearance: none;
+  flex: none;
+  width: 36px;
+  height: 21px;
+  margin: 0;
+  padding: 3px;
+  border: none;
+  border-radius: 14px;
+  background: #85897e;
+  cursor: pointer;
+}
+#live-caustics::before {
+  display: block;
+  content: "";
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: white;
+}
+#live-caustics:checked {
+  background: var(--accent);
+}
+#live-caustics:checked::before {
+  transform: translateX(15px);
+}
+#live-caustics:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
