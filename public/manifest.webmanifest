@@ -1,0 +1,15 @@
+{
+  "name": "Ring Studio",
+  "short_name": "Ring Studio",
+  "description": "Design your ring in 3D in four easy steps.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e1e2da",
+  "theme_color": "#e1e2da",
+  "icons": [
+    { "src": "app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
