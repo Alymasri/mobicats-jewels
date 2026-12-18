@@ -1,0 +1,512 @@
+/* Ring Studio: guided, simplified layout */
+
+/* Hide the original expert design card and expert-only chrome in simple mode */
+.rs-guided #design,
+.rs-guided #mobile-edit,
+.rs-guided .github-star,
+.rs-guided .part-hint {
+  display: none !important;
+}
+.rs-guided:not(.rs-pro-on) #light-toggle,
+.rs-guided:not(.rs-pro-on) #lens-toggle,
+.rs-guided:not(.rs-pro-on) #estimate,
+.rs-guided:not(.rs-pro-on) .status,
+.rs-guided:not(.rs-pro-on) .dock [data-tool="move"],
+.rs-guided:not(.rs-pro-on) .dock [data-tool="focus"],
+.rs-guided:not(.rs-pro-on) .rs-pro {
+  display: none !important;
+}
+/* Libraries now live inside the steps; their old pop-outs stay closed */
+.rs-guided #styles,
+.rs-guided #cuts,
+.rs-guided #library,
+.rs-guided #setting-picker {
+  display: none !important;
+}
+.rs-guided .top-actions #try-on {
+  border-left: 0;
+  border-radius: 8px;
+}
+
+/* Header */
+.rs-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.rs-mark {
+  width: 30px;
+  height: 30px;
+  background: var(--accent);
+  clip-path: polygon(50% 0, 100% 34%, 50% 100%, 0 34%);
+}
+.rs-brand h1 {
+  font: normal 27px/1 var(--serif);
+  letter-spacing: -0.6px;
+  margin: 0;
+}
+.rs-brand small {
+  font-size: 11px;
+  color: var(--sub);
+}
+.rs-guided .brand {
+  top: 24px;
+  left: 28px;
+}
+
+/* Guide card */
+.rs-guide {
+  position: fixed;
+  z-index: 3;
+  left: 26px;
+  top: 84px;
+  bottom: 26px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px 12px;
+}
+.rs-grip {
+  display: none;
+}
+.rs-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4px;
+}
+.rs-steps button {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 7px 2px 6px;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--sub);
+  font-size: 11px;
+  line-height: 1.15;
+  text-align: center;
+}
+.rs-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  font-size: 12px;
+  border: 1.5px solid var(--line);
+  background: #fdfcf6;
+}
+.rs-past .rs-num {
+  background: #e1e9df;
+  border-color: #778c78;
+  color: #213b2c;
+}
+.rs-steps [aria-selected="true"] {
+  color: var(--ink);
+  background: #eeeee6;
+}
+.rs-steps [aria-selected="true"] .rs-num {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.rs-label {
+  font-weight: 600;
+}
+.rs-value {
+  font-size: 9.5px;
+  color: var(--sub);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-height: 11px;
+}
+.rs-panes {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  margin: 10px -4px 0;
+  padding: 0 4px 6px;
+  border-top: 1px solid var(--line);
+}
+.rs-pane h2 {
+  font: normal 25px/1.15 var(--serif);
+  letter-spacing: -0.5px;
+  margin: 14px 0 3px;
+}
+.rs-hint {
+  margin: 0 0 12px;
+  color: var(--sub);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.rs-small {
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Bigger, friendlier choices inside the steps */
+.rs-pane .setting-grid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin: 0;
+}
+.rs-pane .setting-grid button {
+  font-size: 11.5px;
+  padding: 10px 4px 8px;
+  color: var(--ink);
+  border-radius: 9px;
+}
+.rs-pane .setting-grid img {
+  width: 100%;
+  max-width: 78px;
+  height: auto;
+  aspect-ratio: 56 / 40;
+  object-fit: contain;
+}
+.rs-pane .profile-row {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.rs-pane .segmented button {
+  padding: 7px 12px;
+  font-size: 12.5px;
+}
+.rs-target {
+  display: flex;
+  margin-bottom: 12px;
+}
+.rs-target button {
+  flex: 1;
+  white-space: nowrap;
+}
+.rs-pane #quick-gems {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0 0 12px;
+}
+.rs-pane #quick-gems button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 9px;
+  background: #fdfcf6;
+  border: 1px solid var(--line);
+  font-size: 12.5px;
+}
+.rs-pane #quick-gems button[aria-pressed="true"] {
+  border-color: #778c78;
+  background: #e1e9df;
+}
+.rs-pane #quick-gems .facet-chip {
+  width: 22px;
+  height: 22px;
+}
+.rs-pane .search {
+  margin: 0 0 8px;
+}
+.rs-pane #gem-list {
+  max-height: none;
+  overflow: visible;
+}
+.rs-pane .gem-option {
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+.rs-size {
+  margin: 4px 0 16px;
+  padding: 12px 12px 4px;
+  border-radius: 10px;
+  background: #eeeee6;
+}
+.rs-size .slider-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+.rs-size input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+}
+.rs-pane #metals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 6px 0 14px;
+}
+.rs-pane #metals button {
+  width: auto;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #fdfcf6;
+  box-shadow: none;
+  font-size: 12.5px;
+  text-align: left;
+}
+.rs-pane #metals button::before {
+  content: "";
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #fff,
+    var(--metal) 37%,
+    color-mix(in srgb, var(--metal) 65%, #373428) 58%,
+    var(--metal) 85%
+  );
+  box-shadow: inset 0 0 0 1px #0002;
+}
+.rs-pane #metals button::after {
+  content: attr(aria-label);
+}
+.rs-pane #metals button[aria-pressed="true"] {
+  outline: none;
+  border-color: #778c78;
+  background: #e1e9df;
+}
+.rs-pane #metal-name {
+  display: none;
+}
+.rs-pane #metal-name {
+  font-size: 15px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Summary */
+.rs-name {
+  font: normal 22px/1.2 var(--serif);
+  margin: 4px 0 10px;
+}
+.rs-summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 7px 16px;
+  margin: 0 0 16px;
+  font-size: 13px;
+}
+.rs-summary dt {
+  color: var(--sub);
+}
+.rs-summary dd {
+  margin: 0;
+  font-weight: 600;
+}
+.rs-actions {
+  display: grid;
+  gap: 7px;
+}
+.rs-actions button,
+.rs-pro-btns button {
+  padding: 11px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: #fdfcf6;
+  font-size: 13px;
+}
+.rs-actions .rs-primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.rs-status {
+  display: block;
+  margin-top: 9px;
+  color: var(--sub);
+  font-size: 12px;
+  min-height: 15px;
+}
+
+/* Footer */
+.rs-foot {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.rs-foot button {
+  height: 44px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.rs-back {
+  background: #eeeee6;
+}
+.rs-next {
+  background: var(--accent);
+  color: #fff;
+}
+.rs-pro {
+  padding-top: 10px;
+}
+.rs-pro-btns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-top: 6px;
+}
+.rs-pro-btns button {
+  font-size: 11.5px;
+  padding: 9px 4px;
+}
+.rs-extra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 8px;
+}
+.rs-more {
+  background: transparent;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.rs-credit {
+  font-size: 10.5px;
+  color: var(--sub);
+}
+
+/* Move the ring name and dock out of the guide's way on desktop */
+@media (min-width: 701px) {
+  .rs-guided .object-label {
+    left: 400px;
+  }
+  .rs-guided .dock {
+    left: auto;
+    right: 28px;
+    transform: none;
+  }
+  .rs-guided .status {
+    bottom: 84px;
+  }
+  .rs-guided .flyout.library,
+  .rs-guided #band-panel {
+    left: 380px;
+  }
+}
+
+/* Phones: bottom sheet */
+@media (max-width: 700px) {
+  .rs-guided .brand {
+    top: max(10px, env(safe-area-inset-top));
+    left: 14px;
+  }
+  .rs-brand h1 {
+    font-size: 21px;
+  }
+  .rs-brand small {
+    display: none;
+  }
+  .rs-mark {
+    width: 22px;
+    height: 22px;
+  }
+  .rs-guide {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    width: auto;
+    height: 52dvh;
+    border-radius: 18px 18px 0 0;
+    padding: 4px 12px max(10px, env(safe-area-inset-bottom));
+    transition: height 0.25s ease;
+  }
+  .rs-guide.rs-collapsed {
+    height: 150px;
+  }
+  .rs-guide.rs-collapsed .rs-panes,
+  .rs-guide.rs-collapsed .rs-pro,
+  .rs-guide.rs-collapsed .rs-extra {
+    display: none;
+  }
+  .rs-guide.rs-collapsed .rs-steps {
+    margin-bottom: 8px;
+  }
+  .rs-grip {
+    display: block;
+    width: 100%;
+    height: 22px;
+    background: transparent;
+    position: relative;
+  }
+  .rs-grip::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 8px;
+    width: 42px;
+    height: 5px;
+    margin-left: -21px;
+    border-radius: 3px;
+    background: #c9c8bd;
+  }
+  .rs-steps button {
+    padding: 5px 1px;
+  }
+  .rs-value {
+    display: none;
+  }
+  .rs-pane h2 {
+    font-size: 21px;
+    margin-top: 10px;
+  }
+  .rs-hint {
+    font-size: 12.5px;
+    margin-bottom: 10px;
+  }
+  .rs-pane .setting-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .rs-foot button {
+    height: 46px;
+  }
+  /* The dock and labels sit above the sheet */
+  .rs-guided .dock {
+    bottom: calc(52dvh + 8px);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    max-width: 260px;
+  }
+  .rs-guided .object-label {
+    display: none;
+  }
+  .rs-guided:has(.rs-collapsed) .dock {
+    bottom: 158px;
+  }
+  .rs-guided .top-actions {
+    top: max(8px, env(safe-area-inset-top));
+  }
+}
+.rs-guided .brand .brand-mark.rs-mark {
+  width: 30px;
+  height: 30px;
+  mask: none;
+  -webkit-mask: none;
+  background: var(--accent);
+}
+@media (max-width: 700px) {
+  .rs-guided .brand .brand-mark.rs-mark {
+    width: 22px;
+    height: 22px;
+  }
+}

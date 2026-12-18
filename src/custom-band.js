@@ -264,7 +264,7 @@ export class CustomBand {
     // Keep the last valid ring on screen until its replacement is ready.
     if (!fit.headPromise)
       fit.headPromise = fetch(
-        "/assets/heads/" + s.state.setting + "-" + s.state.cut + ".head",
+        import.meta.env.BASE_URL + "assets/heads/" + s.state.setting + "-" + s.state.cut + ".head",
       )
         .then((r) => {
           if (!r.ok) throw Error("Setting head unavailable");

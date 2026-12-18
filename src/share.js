@@ -41,7 +41,7 @@ export function designLink(studio) {
   }
   for (const [name, gem] of studio.accentOverrides)
     p.append("stone", name + ":" + gem);
-  const url = new URL("/", location.origin);
+  const url = new URL(import.meta.env.BASE_URL, location.origin);
   url.search = "";
   url.hash = p.toString();
   return url.href;
@@ -172,7 +172,7 @@ async function uploadPreview(studio, entry) {
     designLink(studio),
   );
   if (state !== entry.design) throw Error("View changed during capture");
-  const response = await fetch("/api/share", {
+  const response = await fetch(import.meta.env.BASE_URL + "api/share", {
     method: "POST",
     headers: { "Content-Type": "image/jpeg", "X-Preview-Key": entry.key },
     body: image,
@@ -185,6 +185,8 @@ async function uploadPreview(studio, entry) {
 
 export function shareDesign(studio) {
   const design = designLink(studio);
+  // Static hosting (GitHub Pages) has no preview service: share the plain design link.
+  if (import.meta.env.VITE_SHARE_PREVIEWS !== "1") return design;
   if (lastPreview?.design !== design) {
     if (!spareTicket) return design;
     const url = new URL("/s/" + spareTicket.id, location.origin);

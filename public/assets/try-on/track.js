@@ -1,4 +1,4 @@
-const root = self.location.origin;
+const root = self.location.href.split("/assets/")[0];
 self.exports = {};
 let tracker;
 self.onmessage = async ({ data }) => {

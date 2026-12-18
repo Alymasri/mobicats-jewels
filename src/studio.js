@@ -259,7 +259,7 @@ export class JewelryStudio {
       w,
       h,
       side,
-      w < 700 ? h * (bandOpen ? 0.19 : 0.045) : 0,
+      w < 700 ? h * (bandOpen ? 0.19 : 0.2) : 0,
       w,
       h,
     );
@@ -291,10 +291,10 @@ export class JewelryStudio {
     const id = setting + "-" + cut;
     if (!this.assets.has(id)) {
       const work = Promise.all([
-        this.gltf.loadAsync("/assets/rings/" + id + ".glb"),
-        this.texLoader.loadAsync("/assets/floors/" + id + ".png"),
-        this.texLoader.loadAsync("/assets/floors/" + id + "-transport.png"),
-        fetch("/assets/fit/" + id + ".fit").then(async (r) => {
+        this.gltf.loadAsync(import.meta.env.BASE_URL + "assets/rings/" + id + ".glb"),
+        this.texLoader.loadAsync(import.meta.env.BASE_URL + "assets/floors/" + id + ".png"),
+        this.texLoader.loadAsync(import.meta.env.BASE_URL + "assets/floors/" + id + "-transport.png"),
+        fetch(import.meta.env.BASE_URL + "assets/fit/" + id + ".fit").then(async (r) => {
           if (!r.ok) throw Error("Missing setting dimensions");
           return gunzipSync(new Uint8Array(await r.arrayBuffer())).buffer;
         }),
@@ -538,8 +538,8 @@ export class JewelryStudio {
       const load = this.hdr
         .loadAsync(
           this.compactGPU
-            ? (rig.compactEnvironment ?? rig.environment)
-            : rig.environment,
+            ? import.meta.env.BASE_URL + (rig.compactEnvironment ?? rig.environment).slice(1)
+            : import.meta.env.BASE_URL + rig.environment.slice(1),
         )
         .then((t) => {
           t.mapping = T.EquirectangularReflectionMapping;

@@ -1,6 +1,6 @@
 const options = {
   baseOptions: {
-    modelAssetPath: "/assets/try-on/hand_landmarker.task",
+    modelAssetPath: import.meta.env.BASE_URL + "assets/try-on/hand_landmarker.task",
     delegate: "CPU",
   },
   numHands: 1,
@@ -18,7 +18,7 @@ export class HandTracker {
       typeof createImageBitmap === "function"
     ) {
       try {
-        this.worker = new Worker("/assets/try-on/track.js");
+        this.worker = new Worker(import.meta.env.BASE_URL + "assets/try-on/track.js");
         this.worker.onmessage = ({ data }) => {
           if (data.type === "error")
             this.pending?.reject(new Error(data.message));
@@ -41,7 +41,7 @@ export class HandTracker {
       "@mediapipe/tasks-vision"
     );
     if (this.closed) return;
-    const files = await FilesetResolver.forVisionTasks("/tracking-runtime");
+    const files = await FilesetResolver.forVisionTasks(import.meta.env.BASE_URL + "tracking-runtime");
     if (this.closed) return;
     const model = await HandLandmarker.createFromOptions(files, options);
     if (this.closed) model.close();

@@ -1,3 +1,22 @@
+# Ring Studio
+
+A simpler, guided version of the open-source 3D ring designer **Mobicat’s Jewels**, made for shoppers and jewellery brands.
+
+**What changed in this version**
+
+- Four plain steps instead of many panels: **Style → Stone → Shape & size → Metal → Done**.
+- Gemstones, cuts, styles and metals are picked right inside each step, with clear labels.
+- Expert tools (band shaping, lighting, camera, materials estimate) are tucked behind **More options**.
+- Phone layout: the ring stays on top, the steps sit in a bottom sheet you can fold away.
+- A summary step with **Try it on**, **Copy link** and **Save a picture**.
+- Runs as a static site on GitHub Pages (see `.github/workflows/pages.yml`). Share links are plain design links, so no server is needed.
+
+## Credits and licence
+
+Built on [Mobicat’s Jewels](https://github.com/shaarmander/mobicats-jewels) by shaarmander, released under the MIT licence. The original copyright and licence notice are kept in `LICENSE`, as the licence requires. Everything below this line is the original project’s README.
+
+---
+
 # Mobicat's Jewels
 
 A free, browser-based ring designer and jewelry viewer. Pick a setting, compare cuts at the same carat weight, and rotate the ring under five studio lighting rigs.

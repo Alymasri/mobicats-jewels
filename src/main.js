@@ -133,7 +133,7 @@ function paint() {
   $("stone-name").textContent = gem.name;
   $("chip").style.setProperty("--stone", gem.color);
   $("cut-name").textContent = cut.name;
-  $("cut-preview").src = "/assets/cuts/" + cut.id + ".webp";
+  $("cut-preview").src = import.meta.env.BASE_URL + "assets/cuts/" + cut.id + ".webp";
   $("carat").value = s.carats;
   $("carat-v").value = s.carats.toFixed(2) + " ct";
   $("carat").setAttribute("aria-valuetext", $("carat-v").value);
@@ -157,7 +157,7 @@ function paint() {
     !studio.stones.some((stone) => stone.userData.role !== "center");
   const name = ringName(s, studio.band.preset ? null : studio.band.options);
   $("design-title").textContent = name;
-  document.title = name + " | Mobicat’s Jewels";
+  document.title = name + " | Ring Studio";
   $("design-detail").textContent =
     center.name + " · " + cut.name + " cut · " + metal.name;
   $("focus-label").textContent =
@@ -165,7 +165,7 @@ function paint() {
   $("style-name").textContent = lib.settings.find(
     (st) => st.id === s.setting,
   ).name;
-  $("style-preview").src = "/assets/styles/" + s.setting + ".webp";
+  $("style-preview").src = import.meta.env.BASE_URL + "assets/styles/" + s.setting + ".webp";
   document.body.style.setProperty(
     "--stage-ink",
     s.rig === "darkfield" ? "#f1f3e9" : "#223126",
@@ -356,7 +356,7 @@ function bind() {
       const url = URL.createObjectURL(blob),
         link = document.createElement("a");
       link.href = url;
-      link.download = "mobicats-jewels-" + name + ".png";
+      link.download = "ring-studio-" + name + ".png";
       document.body.append(link);
       link.click();
       link.remove();
@@ -436,7 +436,7 @@ function bind() {
     const b = document.createElement("button");
     b.dataset.setting = st.id;
     const im = document.createElement("img");
-    im.src = "/assets/styles/" + st.id + ".webp";
+    im.src = import.meta.env.BASE_URL + "assets/styles/" + st.id + ".webp";
     im.alt = "";
     im.loading = "lazy";
     b.append(im);
@@ -451,7 +451,7 @@ function bind() {
   for (const cut of lib.cuts) {
     const b = document.createElement("button");
     const im = document.createElement("img");
-    im.src = "/assets/cuts/" + cut.id + ".webp";
+    im.src = import.meta.env.BASE_URL + "assets/cuts/" + cut.id + ".webp";
     im.alt = "";
     b.dataset.cut = cut.id;
     b.append(im, cut.name);
