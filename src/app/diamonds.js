@@ -92,14 +92,22 @@ app.append(
       el("p", { class: "gs-small gs-muted", text: full }),
       el("a", { class: "gs-btn", href: url, target: "_blank", rel: "noopener", text: note }),
     );
-  const verifyLabs = Object.entries(v.labs).map(([k, l]) => card(k, l.full_name, l.verify_url, "Check a report on " + k + " ↗"));
+  const verifyLabs = [
+    card(
+      "HRD Antwerp",
+      "Enter the report number under “Find diamond grading report”. HRD keeps reports online for ten years; for older ones, contact the lab.",
+      "https://my.hrdantwerp.com/",
+      "Check a report on HRD ↗",
+    ),
+    ...Object.entries(v.labs).map(([k, l]) => card(k, l.full_name, l.verify_url, "Check a report on " + k + " ↗")),
+  ];
   const others = labs
     .filter((l) => !v.labs[l.name] && l.website)
     .map((l) => el("li", {}, el("a", { href: l.website, target: "_blank", rel: "noopener", text: `${l.name}` }), el("span", { class: "gs-muted", text: " · " + l.full_name })));
   panes.report.append(
-    el("div", { class: "gs-card gs-pad" }, el("h3", { style: "margin-top:0", text: "Three checks before you trust a certificate" }), el("ol", { class: "dm-steps" }, ...v.checklist.map((c) => el("li", { text: c })))),
-    el("h2", { class: "gs-h", text: "Check on the lab’s own website" }),
+    el("h2", { class: "gs-h", style: "margin-top:4px", text: "Check on the lab’s own website" }),
     el("div", { class: "gs-grid" }, ...verifyLabs),
+    el("div", { class: "gs-card gs-pad", style: "margin-top:16px" }, el("h3", { style: "margin-top:0", text: "Three checks before you trust a certificate" }), el("ol", { class: "dm-steps" }, ...v.checklist.map((c) => el("li", { text: c })))),
     el("h2", { class: "gs-h", text: "Other gem labs" }),
     el("p", { class: "gs-small gs-muted", text: "Use each lab’s own site to look up its reports." }),
     el("ul", { class: "dm-list" }, ...others),
