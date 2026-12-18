@@ -1,0 +1,2213 @@
+[
+{
+"id": "alexandrite",
+"name": "Alexandrite",
+"color": "#064a67",
+"family": "Chrysoberyl",
+"formula": "BeAl₂O₄",
+"crystal": "orthorhombic",
+"hardness": 8.5,
+"hardnessNote": null,
+"wear": "great",
+"sg": 3.73,
+"ri": "1.746-1.755",
+"colors": [
+"Green in daylight",
+"Red in incandescent light"
+],
+"colorCause": "Cr³⁺ causes color-change effect",
+"pleochroism": "strong",
+"treatments": [],
+"treatmentNote": "Virtually untreated; origin commands significant premium",
+"disclose": false,
+"origin": [
+"Ural Mountains, Russia",
+"Brazil",
+"Sri Lanka"
+],
+"story": "Discovered in the Urals in 1830 and named for Tsar Alexander II. Its green-to-red colour change makes it among the rarest gems.",
+"summary": "Discovered in the Urals in 1830 and named for Tsar Alexander II.",
+"birthMonths": [
+6
+],
+"simulants": [
+"synthetic color-change corundum",
+"synthetic alexandrite"
+]
+},
+{
+"id": "amazonite",
+"name": "Amazonite",
+"color": "#5fb7a8",
+"family": "Feldspar (Microcline)",
+"formula": "KAlSi₃O₈",
+"crystal": "triclinic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.56,
+"ri": "1.518-1.530",
+"colors": [
+"Blue-green",
+"Teal green",
+"Pale blue"
+],
+"colorCause": "Pb²⁺ substituting for K⁺ produces blue-green; contains trace Rb and Cs",
+"pleochroism": "weak",
+"treatments": [
+"wax-impregnation",
+"dyeing"
+],
+"treatmentNote": "Famous sources include Miass (Russia) and Pikes Peak (USA)",
+"disclose": true,
+"origin": [
+"Brazil",
+"Colorado, USA",
+"Russia",
+"Madagascar"
+],
+"story": "Amazonite is named for the Amazon (erroneously); its blue-green checkerboard is distinctive. Used in ancient Egypt.",
+"summary": "Amazonite is named for the Amazon (erroneously); its blue-green checkerboard is distinctive.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "amber",
+"name": "Amber",
+"color": "#fbd335",
+"family": "Organic (fossil resin)",
+"formula": "C₁₀H₁₆O (polymerised resin)",
+"crystal": "amorphous",
+"hardness": 2.5,
+"hardnessNote": "Soft",
+"wear": "delicate",
+"sg": 1.08,
+"ri": "1.54",
+"colors": [
+"Honey",
+"Deep red",
+"Blue (Dominican)"
+],
+"colorCause": "Resin oxidation, trace S/Fe",
+"pleochroism": "none",
+"treatments": [
+"heating"
+],
+"treatmentNote": "Baltic amber most common; insect inclusions most prized",
+"disclose": true,
+"origin": [
+"Baltic Sea",
+"Myanmar",
+"Dominican Republic",
+"Mexico"
+],
+"story": "Amber fossilises ancient resin, preserving insects and plants. Baltic amber was traded to Rome and China since antiquity.",
+"summary": "Amber fossilises ancient resin, preserving insects and plants.",
+"birthMonths": [],
+"simulants": [
+"copal (younger resin)",
+"plastic",
+"glass"
+]
+},
+{
+"id": "amethyst",
+"name": "Amethyst",
+"color": "#b251c2",
+"family": "Quartz",
+"formula": "SiO₂",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.65,
+"ri": "1.544-1.553",
+"colors": [
+"Violet",
+"Deep purple",
+"Lavender"
+],
+"colorCause": "Fe⁴⁺ color center + Fe²⁺ → Fe⁴⁺ charge transfer",
+"pleochroism": "weak",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Heat can convert to citrine (yellow) or prasiolite (green)",
+"disclose": true,
+"origin": [
+"Brazil",
+"Uruguay",
+"Zambia",
+"Russia"
+],
+"story": "Amethyst has symbolised royalty and sobriety since antiquity (Greek 'not drunk'). Uruguay deep-purple stones are most sought.",
+"summary": "Amethyst has symbolised royalty and sobriety since antiquity (Greek 'not drunk').",
+"birthMonths": [
+2
+],
+"simulants": [
+"purple glass",
+"synthetic amethyst",
+"purple sapphire"
+]
+},
+{
+"id": "apatite",
+"name": "Apatite",
+"color": "#98d3f8",
+"family": "Phosphate",
+"formula": "Ca₅(PO₄)₃(F,OH,Cl)",
+"crystal": "hexagonal",
+"hardness": 5,
+"hardnessNote": "Soft — rarely faceted",
+"wear": "delicate",
+"sg": 3.17,
+"ri": "1.63-1.65",
+"colors": [
+"Paraíba-blue",
+"Mint green",
+"Yellow"
+],
+"colorCause": "Rare-earth gives Paraíba blue",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Burmese Paraíba-blue apatite prized by collectors",
+"disclose": false,
+"origin": [
+"Myanmar",
+"Madagascar",
+"Brazil",
+"Mexico"
+],
+"story": "Apatite forms human bones and teeth; gem apatite is sought for its Paraíba-like blue.",
+"summary": "Apatite forms human bones and teeth; gem apatite is sought for its Paraíba-like blue.",
+"birthMonths": [],
+"simulants": [
+"paraiba tourmaline",
+"blue zircon"
+]
+},
+{
+"id": "aquamarine",
+"name": "Aquamarine",
+"color": "#d2efec",
+"family": "Beryl",
+"formula": "Be₃Al₂Si₆O₁₈",
+"crystal": "hexagonal",
+"hardness": 7.75,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.68,
+"ri": "1.564-1.596",
+"colors": [
+"Sky blue",
+"Sea blue",
+"Greenish blue"
+],
+"colorCause": "Fe²⁺ ion absorbs red-yellow light → transmitted blue-green",
+"pleochroism": "weak",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Heat treatment can convert greenish hues to stable blue",
+"disclose": true,
+"origin": [
+"Minas Gerais, Brazil",
+"Madagascar",
+"Pakistan"
+],
+"story": "Beryl cousin of emerald. Brazil's Minas Gerais yields the finest aquamarine, long a sailor's talisman.",
+"summary": "Beryl cousin of emerald.",
+"birthMonths": [
+3
+],
+"simulants": [
+"blue topaz",
+"blue zircon",
+"blue spinel"
+]
+},
+{
+"id": "aventurine-quartz",
+"name": "Aventurine Quartz",
+"color": "#3f8f5a",
+"family": "Quartz (microcrystalline)",
+"formula": "SiO₂ + Cr-mica / hematite",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.64,
+"ri": "1.544-1.553",
+"colors": [
+"Green",
+"Red-brown",
+"Blue"
+],
+"colorCause": "Green from fuchsite (chrome mica) inclusions; red-brown from hematite",
+"pleochroism": "none",
+"treatments": [
+"dyeing"
+],
+"treatmentNote": "Commercial blue varieties are often dyed; green is the most common natural color, sourced mainly from India",
+"disclose": true,
+"origin": [
+"India",
+"Brazil",
+"Spain"
+],
+"story": "Aventurine's sparkle comes from mica/hematite inclusions; the name stems from Italian 'per avventura' (by chance).",
+"summary": "Aventurine's sparkle comes from mica/hematite inclusions; the name stems from Italian 'per avventura' (by chance).",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "chalcedony",
+"name": "Chalcedony / Agate",
+"color": "#9bb6c9",
+"family": "Quartz (microcrystalline)",
+"formula": "SiO₂",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.6,
+"ri": "1.530-1.543",
+"colors": [
+"Multi-color banded (agate)",
+"Blue (blue chalcedony)",
+"Black (onyx)",
+"White",
+"Red (carnelian / sard)"
+],
+"colorCause": "Impurity / inclusion coloration; dyeing is very common in commercial material",
+"pleochroism": "none",
+"treatments": [
+"dyeing",
+"heat-treatment"
+],
+"treatmentNote": "Agate dyeing techniques are thousands of years old; nearly all black and blue agate on the market is dyed",
+"disclose": true,
+"origin": [
+"Brazil",
+"India",
+"Oregon, USA",
+"Madagascar"
+],
+"story": "Chalcedony is the microcrystalline quartz family (agate, carnelian, blue chalcedony). Rome used it for intaglio seals.",
+"summary": "Chalcedony is the microcrystalline quartz family (agate, carnelian, blue chalcedony).",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "charoite",
+"name": "Charoite",
+"color": "#7d4f96",
+"family": "Inosilicate",
+"formula": "(K,Sr,Ba,Na)₁₅₋₁₆(Ca,Na)₃₂[Si₆O₁₁(O,OH)₆]₂[Si₈O₂₂]₂(OH,F)₄·~1.5H₂O",
+"crystal": "monoclinic",
+"hardness": 5.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.54,
+"ri": "1.550-1.559",
+"colors": [
+"Violet",
+"Purple (with silky luster)",
+"Pale lavender"
+],
+"colorCause": "Mn²⁺/Fe³⁺ violet; fibrous structure produces silky luster",
+"pleochroism": "strong",
+"treatments": [],
+"treatmentNote": "Only found at the Chara River, Sakha Republic, Russia",
+"disclose": false,
+"origin": [
+"Siberia, Russia"
+],
+"story": "Charoite comes only from Siberia's Chara River, confirmed in the 1970s; its purple silky chatoyancy is one-of-a-kind.",
+"summary": "Charoite comes only from Siberia's Chara River, confirmed in the 1970s; its purple silky chatoyancy is one-of-a-kind.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "chrysoberyl",
+"name": "Chrysoberyl",
+"color": "#fbf893",
+"family": "Chrysoberyl",
+"formula": "BeAl₂O₄",
+"crystal": "orthorhombic",
+"hardness": 8.5,
+"hardnessNote": null,
+"wear": "great",
+"sg": 3.72,
+"ri": "1.745-1.755",
+"colors": [
+"Pale yellow",
+"Honey yellow",
+"Greenish yellow"
+],
+"colorCause": "Fe³⁺ produces yellow-green",
+"pleochroism": "strong",
+"treatments": [],
+"treatmentNote": "Same mineral species as alexandrite; cymophane (cat's-eye) is the prized variety",
+"disclose": false,
+"origin": [
+"Brazil",
+"Sri Lanka",
+"Madagascar",
+"Urals, Russia"
+],
+"story": "Chrysoberyl is famous for cat's-eye (cymophane) and alexandrite; it ranks a hard 8.5.",
+"summary": "Chrysoberyl is famous for cat's-eye (cymophane) and alexandrite; it ranks a hard 8.5.",
+"birthMonths": [],
+"simulants": [
+"peridot",
+"yellow sapphire"
+]
+},
+{
+"id": "chrysoprase",
+"name": "Chrysoprase",
+"color": "#62b27a",
+"family": "Quartz (microcrystalline chalcedony)",
+"formula": "SiO₂ + Ni",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.6,
+"ri": "1.530-1.543",
+"colors": [
+"Apple green",
+"Bright green",
+"Mint green"
+],
+"colorCause": "Ni²⁺ inclusions or Ni substituting for Si produce green",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation"
+],
+"treatmentNote": "Color may fade under prolonged sunlight; distinct from dyed green agate",
+"disclose": true,
+"origin": [
+"Queensland, Australia",
+"Poland",
+"California, USA"
+],
+"story": "Chrysoprase's apple-green comes from nickel; it is the most precious translucent quartz, collected by Frederick the Great.",
+"summary": "Chrysoprase's apple-green comes from nickel; it is the most precious translucent quartz, collected by Frederick the Great.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "citrine",
+"name": "Citrine",
+"color": "#ffe884",
+"family": "Quartz",
+"formula": "SiO₂",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.65,
+"ri": "1.544-1.553",
+"colors": [
+"Pale yellow",
+"Honey yellow",
+"Smoky brown"
+],
+"colorCause": "Fe³⁺ color-center coloration",
+"pleochroism": "none",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Most commercial citrine is heat-treated amethyst",
+"disclose": true,
+"origin": [
+"Brazil",
+"Spain",
+"Scotland"
+],
+"story": "Most citrine is heat-treated amethyst. The name derives from French 'citron' (lemon); Scotland once produced natural stones.",
+"summary": "Most citrine is heat-treated amethyst.",
+"birthMonths": [
+11
+],
+"simulants": [
+"yellow topaz",
+"yellow sapphire"
+]
+},
+{
+"id": "coral",
+"name": "Coral (gem-grade)",
+"color": "#e0604f",
+"family": "Organic (coral skeleton)",
+"formula": "CaCO₃ (calcite)",
+"crystal": "amorphous",
+"hardness": 3.5,
+"hardnessNote": "Soft",
+"wear": "delicate",
+"sg": 2.65,
+"ri": "1.49-1.66",
+"colors": [
+"Deep red (aka)",
+"Pink (momo)",
+"White",
+"Angel skin"
+],
+"colorCause": "Iron / organic pigments",
+"pleochroism": "none",
+"treatments": [
+"waxing",
+"dyeing"
+],
+"treatmentNote": "Japanese aka deep-red priciest; avoid acid and heat",
+"disclose": true,
+"origin": [
+"Japan",
+"Mediterranean",
+"Taiwan",
+"Hawaii"
+],
+"story": "Coral has adorned religions and royals since antiquity; Rome prized it as lightning-proof. Japanese aka coral was treasured in Ming-Qing China.",
+"summary": "Coral has adorned religions and royals since antiquity; Rome prized it as lightning-proof.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "diamond",
+"name": "Diamond",
+"color": "#fffefa",
+"family": "Diamond",
+"formula": "C",
+"crystal": "cubic",
+"hardness": 10,
+"hardnessNote": "Hardest natural material",
+"wear": "great",
+"sg": 3.52,
+"ri": "2.417-2.419",
+"colors": [
+"Colorless",
+"Fancy Yellow"
+],
+"colorCause": "Pure (colorless); N atoms cause yellow",
+"pleochroism": null,
+"treatments": [
+"high-pressure-high-temperature"
+],
+"treatmentNote": "HPHT treatment must be disclosed; natural vs. synthetic distinguished by laser inscription",
+"disclose": true,
+"origin": [
+"Golconda, India",
+"South Africa",
+"Yakutia, Russia",
+"Botswana"
+],
+"story": "Diamond's 'eternal' symbolism stems from its hardness. Golconda yielded the great legends (Hope, Regent); Kimberley (1866) transformed supply.",
+"summary": "Diamond's 'eternal' symbolism stems from its hardness.",
+"birthMonths": [
+4
+],
+"simulants": [
+"moissanite",
+"cubic zirconia",
+"white sapphire",
+"white topaz",
+"white zircon"
+]
+},
+{
+"id": "dioptase",
+"name": "Dioptase",
+"color": "#11806a",
+"family": "Cyclosilicate",
+"formula": "CuSiO₂(OH)₂  [Cu₆Si₆O₁₈·6H₂O]",
+"crystal": "trigonal",
+"hardness": 5.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 3.3,
+"ri": "1.644-1.709",
+"colors": [
+"Vivid emerald-green, very saturated",
+"Blue-green"
+],
+"colorCause": "Cu²⁺ produces vivid emerald-green",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Color rivals emerald but is even more saturated; lower hardness (5.5) limits everyday wear",
+"disclose": false,
+"origin": [
+"Namibia",
+"DR Congo",
+"Russia"
+],
+"story": "Dioptase's intense emerald-green crystals are stunning but soft; it is mostly a mineral specimen.",
+"summary": "Dioptase's intense emerald-green crystals are stunning but soft; it is mostly a mineral specimen.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "emerald",
+"name": "Emerald",
+"color": "#009a58",
+"family": "Beryl",
+"formula": "Be₃Al₂Si₆O₁₈",
+"crystal": "hexagonal",
+"hardness": 7.75,
+"hardnessNote": "Brittle; avoid impact",
+"wear": "good",
+"sg": 2.72,
+"ri": "1.577-1.583",
+"colors": [
+"Muzo Green",
+"Colombian Green"
+],
+"colorCause": "Chromium and/or vanadium trace ions",
+"pleochroism": "weak",
+"treatments": [
+"cedar-oil-filling"
+],
+"treatmentNote": "Cedar-oil filling is industry standard; \"no oil\" commands significant premiums",
+"disclose": true,
+"origin": [
+"Muzo / Chivor, Colombia",
+"Zambia",
+"Brazil"
+],
+"story": "Colombian Muzo greens with a blue cast are most prized; Spanish colonists mined them from the 1500s. Cleopatra's Egyptian mines are the oldest known source.",
+"summary": "Colombian Muzo greens with a blue cast are most prized; Spanish colonists mined them from the 1500s.",
+"birthMonths": [
+5
+],
+"simulants": [
+"green garnet (tsavorite, demantoid)",
+"green tourmaline",
+"peridot",
+"chrome diopside",
+"synthetic emerald"
+]
+},
+{
+"id": "fluorite",
+"name": "Fluorite",
+"color": "#c2a7eb",
+"family": "Halide (calcium fluoride)",
+"formula": "CaF₂",
+"crystal": "cubic",
+"hardness": 4,
+"hardnessNote": "Soft — carvings or collector facets",
+"wear": "delicate",
+"sg": 3.18,
+"ri": "1.43",
+"colors": [
+"Purple",
+"Green",
+"Yellow",
+"Blue",
+"Rainbow"
+],
+"colorCause": "Rare-earth and colour centres",
+"pleochroism": "weak",
+"treatments": [
+"irradiation"
+],
+"treatmentNote": "'Rainbow' fluorite fluoresces; glass imitations common",
+"disclose": false,
+"origin": [
+"China",
+"Mexico",
+"South Africa",
+"Derbyshire, UK"
+],
+"story": "Fluorite gave its name to fluorescence itself; its colour range rivals any mineral.",
+"summary": "Fluorite gave its name to fluorescence itself; its colour range rivals any mineral.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "garnet-almandine",
+"name": "Almandine (Garnet)",
+"color": "#7a1f2b",
+"family": "Garnet (Almandine)",
+"formula": "Fe₃Al₂(SiO₄)₃",
+"crystal": "cubic",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 4.05,
+"ri": "1.770-1.820",
+"colors": [
+"Deep red",
+"Purplish red",
+"Brownish red"
+],
+"colorCause": "Fe²⁺ produces deep red color",
+"pleochroism": "none",
+"treatments": [],
+"treatmentNote": "Most common commercial garnet, typically untreated",
+"disclose": false,
+"origin": [
+"India",
+"Sri Lanka",
+"USA",
+"Madagascar"
+],
+"story": "Almandine is the common red garnet; medieval lapidaries coined 'garnet' from pomegranate seeds.",
+"summary": "Almandine is the common red garnet; medieval lapidaries coined 'garnet' from pomegranate seeds.",
+"birthMonths": [
+1
+],
+"simulants": [
+"ruby",
+"spinel",
+"tourmaline"
+]
+},
+{
+"id": "garnet-demantoid",
+"name": "Demantoid (Garnet)",
+"color": "#4fa83a",
+"family": "Garnet (Andradite)",
+"formula": "Ca₃Fe₂(SiO₄)₃",
+"crystal": "cubic",
+"hardness": 6.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 3.85,
+"ri": "1.880-1.940",
+"colors": [
+"Vivid green",
+"Yellowish green"
+],
+"colorCause": "Cr³⁺ produces vivid green; very high dispersion (0.057, near diamond)",
+"pleochroism": "none",
+"treatments": [],
+"treatmentNote": "Russian Ural Mountains are the most famous source; \"horsetail\" inclusions are characteristic",
+"disclose": false,
+"origin": [
+"Urals, Russia",
+"Namibia"
+],
+"story": "Demantoid is the green garnet king with dispersion exceeding diamond; beloved in Russian imperial jewelry.",
+"summary": "Demantoid is the green garnet king with dispersion exceeding diamond; beloved in Russian imperial jewelry.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "garnet-pyrope",
+"name": "Pyrope (Garnet)",
+"color": "#8e1b25",
+"family": "Garnet (Pyrope)",
+"formula": "Mg₃Al₂(SiO₄)₃",
+"crystal": "cubic",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 3.78,
+"ri": "1.714-1.940",
+"colors": [
+"Deep red",
+"Purplish red",
+"Rose red"
+],
+"colorCause": "Trace Fe²⁺ produces deep red (without Fe, almost colorless)",
+"pleochroism": "none",
+"treatments": [],
+"treatmentNote": "Famous \"Bohemian garnets\" are mostly pyrope-almandine mixes",
+"disclose": false,
+"origin": [
+"Bohemia, Czech Republic",
+"South Africa",
+"Tanzania"
+],
+"story": "Pyrope's deep red nears black; Bohemia mined it since antiquity and it appears in ancient European tombs.",
+"summary": "Pyrope's deep red nears black; Bohemia mined it since antiquity and it appears in ancient European tombs.",
+"birthMonths": [
+1
+],
+"simulants": [
+"ruby",
+"spinel",
+"tourmaline"
+]
+},
+{
+"id": "garnet-spessartine",
+"name": "Spessartine (Garnet)",
+"color": "#e0701c",
+"family": "Garnet (Spessartine)",
+"formula": "Mn₃Al₂(SiO₄)₃",
+"crystal": "cubic",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 4.16,
+"ri": "1.790-1.820",
+"colors": [
+"Orange yellow",
+"Tangerine",
+"Fanta orange"
+],
+"colorCause": "Mn²⁺ produces orange-yellow to tangerine red",
+"pleochroism": "none",
+"treatments": [],
+"treatmentNote": "Fanta garnet is Fe-bearing spessartine",
+"disclose": false,
+"origin": [
+"Xinjiang, China",
+"Namibia",
+"Madagascar",
+"USA"
+],
+"story": "Spessartine (mandarin garnet) glows orange; its vivid tone has surged in demand.",
+"summary": "Spessartine (mandarin garnet) glows orange; its vivid tone has surged in demand.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "heliodor",
+"name": "Heliodor (golden beryl)",
+"color": "#fef4ac",
+"family": "Beryl",
+"formula": "Be₃Al₂(SiO₃)₆",
+"crystal": "hexagonal",
+"hardness": 7.75,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.7,
+"ri": "1.57-1.58",
+"colors": [
+"Golden",
+"Yellow-green"
+],
+"colorCause": "Fe³⁺ golden",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Beryl's yellow member; heat can improve tone",
+"disclose": false,
+"origin": [
+"Namibia",
+"Brazil",
+"Madagascar",
+"Ukraine"
+],
+"story": "Heliodor takes its name from the Greek sun-god Helios; golden African crystals are collectors' favourites.",
+"summary": "Heliodor takes its name from the Greek sun-god Helios; golden African crystals are collectors' favourites.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "iolite",
+"name": "Iolite",
+"color": "#4c6ae8",
+"family": "Cordierite",
+"formula": "Mg₂Al₄Si₅O₁₈",
+"crystal": "orthorhombic",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.6,
+"ri": "1.522-1.578",
+"colors": [
+"Violet blue",
+"Blue-purple",
+"Smoky blue"
+],
+"colorCause": "Fe²⁺ coloration, strong trichroism (different colors from different axes)",
+"pleochroism": "strong",
+"treatments": [],
+"treatmentNote": "No known treatments; Vikings used it as a polarization navigation aid",
+"disclose": false,
+"origin": [
+"India",
+"Sri Lanka",
+"Madagascar",
+"Tanzania"
+],
+"story": "Iolite's strong trichroism let Viking navigators use it as a polarizing compass — the 'water sapphire'.",
+"summary": "Iolite's strong trichroism let Viking navigators use it as a polarizing compass — the 'water sapphire'.",
+"birthMonths": [],
+"simulants": [
+"tanzanite",
+"blue sapphire"
+]
+},
+{
+"id": "jadeite",
+"name": "Jadeite (Burmese Jade)",
+"color": "#3f9a5c",
+"family": "Jadeite (Pyroxene)",
+"formula": "NaAlSi₂O₆",
+"crystal": "monoclinic",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 3.34,
+"ri": "1.660-1.680",
+"colors": [
+"Imperial green",
+"Apple green",
+"Lavender",
+"Red",
+"Colorless"
+],
+"colorCause": "Cr³⁺ green; Fe³⁺ purple; Fe³⁺ red (secondary)",
+"pleochroism": "weak",
+"treatments": [
+"wax-impregnation",
+"polymer-impregnation",
+"heat-treatment",
+"dyeing"
+],
+"treatmentNote": "B+C jade uses acid-bleaching + polymer filling; strict disclosure required",
+"disclose": true,
+"origin": [
+"Myanmar",
+"Guatemala",
+"Japan"
+],
+"story": "Jadeite became China's 'king of jade' after the Ming dynasty; imperial green is most valued. Myanmar is the only commercial source.",
+"summary": "Jadeite became China's 'king of jade' after the Ming dynasty; imperial green is most valued.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "kunzite",
+"name": "Kunzite",
+"color": "#f2d1f4",
+"family": "Spodumene",
+"formula": "LiAlSi₂O₆",
+"crystal": "monoclinic",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 3.18,
+"ri": "1.66-1.68",
+"colors": [
+"Pale lilac-pink",
+"Lavender"
+],
+"colorCause": "Mn³⁺",
+"pleochroism": "strong",
+"treatments": [
+"irradiation"
+],
+"treatmentNote": "Named 1902 for G.F. Kunz; colour fades in strong light",
+"disclose": true,
+"origin": [
+"Afghanistan",
+"Brazil",
+"Madagascar",
+"California, USA"
+],
+"story": "Kunzite was named in 1902 by Tiffany's gemologist G.F. Kunz — a rising star among pink gems.",
+"summary": "Kunzite was named in 1902 by Tiffany's gemologist G.F.",
+"birthMonths": [],
+"simulants": [
+"morganite",
+"pink sapphire"
+]
+},
+{
+"id": "kyanite",
+"name": "Kyanite",
+"color": "#315ebd",
+"family": "Silicate (disthene)",
+"formula": "Al₂SiO₅",
+"crystal": "triclinic",
+"hardness": 5.5,
+"hardnessNote": "Directional hardness: 4.5 length, 7 across",
+"wear": "care",
+"sg": 3.68,
+"ri": "1.71-1.73",
+"colors": [
+"Deep blue",
+"Blue-black",
+"Green"
+],
+"colorCause": "Fe/Ti blue",
+"pleochroism": "strong",
+"treatments": [
+"heating"
+],
+"treatmentNote": "Rarely anisotropic hardness; orange kyanite (Mn) pricier",
+"disclose": false,
+"origin": [
+"Brazil",
+"Nepal",
+"Myanmar",
+"North Carolina, USA"
+],
+"story": "Kyanite means 'blue' in Greek; its direction-dependent hardness is unique among gems.",
+"summary": "Kyanite means 'blue' in Greek; its direction-dependent hardness is unique among gems.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "labradorite",
+"name": "Labradorite",
+"color": "#4b6a7a",
+"family": "Feldspar (Plagioclase)",
+"formula": "(Ca,Na)(Si,Al)₄O₈",
+"crystal": "triclinic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.7,
+"ri": "1.560-1.572",
+"colors": [
+"Gray-blue with labradorescence",
+"Dark gray with blue-green flash",
+"Full spectrum (Spectrolite)"
+],
+"colorCause": "Nanoscale compositional striations produce interference colors (see Optical Phenomena — Labradorescence)",
+"pleochroism": "none",
+"treatments": [
+"surface-coating"
+],
+"treatmentNote": "Labradorescence is a structural effect and cannot be artificially enhanced; surface coating sometimes used to add color",
+"disclose": true,
+"origin": [
+"Labrador, Canada",
+"Madagascar",
+"Finland"
+],
+"story": "Labradorite's iridescence (labradorescence) stems from lamellar twinning; the Finnish variety is 'spectrolite'.",
+"summary": "Labradorite's iridescence (labradorescence) stems from lamellar twinning; the Finnish variety is 'spectrolite'.",
+"birthMonths": [],
+"simulants": [
+"spectrolite (gem variety of same)",
+"andesine (treated)"
+]
+},
+{
+"id": "lapis-lazuli",
+"name": "Lapis Lazuli",
+"color": "#22388f",
+"family": "Lazurite (rock)",
+"formula": "(Na,Ca)₈(AlSiO₄)₆(S,SO₄,Cl)₂",
+"crystal": "cubic",
+"hardness": 5.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.85,
+"ri": "1.500-1.500",
+"colors": [
+"Deep blue (imperial)",
+"Sky blue",
+"Violet-blue"
+],
+"colorCause": "S₃⁻ sulfur radical color centers produce deep blue",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation",
+"dyeing"
+],
+"treatmentNote": "Fine quality contains small golden pyrite specks (\"stardust\"); Afghanistan is the most famous source",
+"disclose": true,
+"origin": [
+"Badakhshan, Afghanistan",
+"Chile",
+"Lake Baikal, Russia"
+],
+"story": "Lapis lazuli supplied the pharaohs and Renaissance ultramarine. Afghanistan's Sar-e-Sang mine has run for 6,000 years.",
+"summary": "Lapis lazuli supplied the pharaohs and Renaissance ultramarine.",
+"birthMonths": [
+12
+],
+"simulants": [
+"dyed howlite",
+"sodalite",
+"glass"
+]
+},
+{
+"id": "malachite",
+"name": "Malachite",
+"color": "#1d7a4f",
+"family": "Carbonate",
+"formula": "Cu₂CO₃(OH)₂",
+"crystal": "monoclinic",
+"hardness": 4,
+"hardnessNote": null,
+"wear": "delicate",
+"sg": 3.8,
+"ri": "1.655-1.909",
+"colors": [
+"Bright green",
+"Dark green",
+"Peacock green"
+],
+"colorCause": "Cu²⁺ produces blue-green to bright green",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation",
+"surface-coating"
+],
+"treatmentNote": "Low toughness; carved pieces typically treated with protective wax",
+"disclose": true,
+"origin": [
+"DR Congo",
+"Zambia",
+"Urals, Russia",
+"Australia"
+],
+"story": "Malachite has coloured paints and palaces since antiquity; St Petersburg's Malachite Hall is its zenith.",
+"summary": "Malachite has coloured paints and palaces since antiquity; St Petersburg's Malachite Hall is its zenith.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "moonstone",
+"name": "Moonstone",
+"color": "#dfe4ea",
+"family": "Feldspar (Orthoclase)",
+"formula": "(K,Na)AlSi₃O₈ (with albite lamellae)",
+"crystal": "monoclinic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.57,
+"ri": "1.518-1.530",
+"colors": [
+"White with blue sheen",
+"White with silver sheen",
+"White with rainbow sheen"
+],
+"colorCause": "Albite/orthoclase lamellar scattering (see Optical Phenomena — Adularescence)",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation",
+"surface-coating"
+],
+"treatmentNote": "Impregnation can enhance the adularescent sheen",
+"disclose": true,
+"origin": [
+"Sri Lanka",
+"India",
+"Madagascar"
+],
+"story": "Moonstone's adularescence comes from feldspar lamellar scattering; Romans believed it was frozen moonlight.",
+"summary": "Moonstone's adularescence comes from feldspar lamellar scattering; Romans believed it was frozen moonlight.",
+"birthMonths": [
+6
+],
+"simulants": [
+"chalcedony",
+"milky quartz",
+"opal"
+]
+},
+{
+"id": "morganite",
+"name": "Morganite",
+"color": "#f2d1e9",
+"family": "Beryl",
+"formula": "Be₃Al₂Si₆O₁₈",
+"crystal": "hexagonal",
+"hardness": 7.75,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.71,
+"ri": "1.560-1.600",
+"colors": [
+"Pink",
+"Peach pink",
+"Purplish pink"
+],
+"colorCause": "Mn²⁺ produces pink color",
+"pleochroism": "weak",
+"treatments": [
+"heat-treatment",
+"irradiation"
+],
+"treatmentNote": "Heat or irradiation can intensify yellow or pink saturation",
+"disclose": true,
+"origin": [
+"Brazil",
+"Madagascar",
+"Afghanistan"
+],
+"story": "Pink beryl named in 1910 for banker J.P. Morgan, a noted gem collector.",
+"summary": "Pink beryl named in 1910 for banker J.P.",
+"birthMonths": [],
+"simulants": [
+"pink sapphire",
+"kunzite"
+]
+},
+{
+"id": "nephrite",
+"name": "Nephrite (Hetian Jade)",
+"color": "#4f7a4a",
+"family": "Nephrite (Amphibole)",
+"formula": "Ca₂(Mg,Fe)₅Si₈O₂₂(OH)₂",
+"crystal": "monoclinic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.96,
+"ri": "1.606-1.632",
+"colors": [
+"Mutton-fat white",
+"Greenish white",
+"Spinach green",
+"Topaz yellow",
+"Brown (sugar)"
+],
+"colorCause": "Fe²⁺ green, Fe³⁺ brown-yellow",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation",
+"dyeing"
+],
+"treatmentNote": "Different mineral species from jadeite (pyroxene); Xinjiang Hetian is the most famous source",
+"disclose": true,
+"origin": [
+"Hetian, Xinjiang, China",
+"British Columbia, Canada",
+"Russia"
+],
+"story": "Nephrite anchors 8,000 years of Chinese jade culture; Hetian white jade was the imperial standard ('virtue like jade').",
+"summary": "Nephrite anchors 8,000 years of Chinese jade culture; Hetian white jade was the imperial standard ('virtue like jade').",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "obsidian",
+"name": "Obsidian",
+"color": "#22232a",
+"family": "Volcanic glass",
+"formula": "SiO₂ (amorphous)",
+"crystal": "amorphous",
+"hardness": 5.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.4,
+"ri": "1.48-1.51",
+"colors": [
+"Black",
+"Brown (mahogany)",
+"Silver/gold sheen",
+"Rainbow (iridescent)"
+],
+"colorCause": "Trace Fe/Mg produces black; gas bubbles / crystallites produce iridescence",
+"pleochroism": "none",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Natural glass, not a crystalline mineral; heat treatment can enhance silver/gold sheen",
+"disclose": false,
+"origin": [
+"Oregon, USA",
+"Mexico",
+"Iceland",
+"Hokkaido, Japan"
+],
+"story": "Obsidian is volcanic glass; the Aztecs made blades and mirrors from it. Rainbow and silver sheen are prized variants.",
+"summary": "Obsidian is volcanic glass; the Aztecs made blades and mirrors from it.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "opal",
+"name": "Opal",
+"color": "#c9d8e6",
+"family": "Opal",
+"formula": "SiO₂·nH₂O",
+"crystal": "amorphous",
+"hardness": 5.5,
+"hardnessNote": "Hydrated; avoid heat and dehydration",
+"wear": "care",
+"sg": 2.1,
+"ri": "1.370-1.470",
+"colors": [
+"Black Opal",
+"White Opal",
+"Fire Opal"
+],
+"colorCause": "Silica sphere diffraction grating produces play-of-color",
+"pleochroism": null,
+"treatments": [
+"sugar-acid-treatment"
+],
+"treatmentNote": "Sugar-acid treatment simulates black opal; must be disclosed",
+"disclose": true,
+"origin": [
+"Andamooka / Lightning Ridge, Australia",
+"Ethiopia",
+"Mexico"
+],
+"story": "Australia supplies ~95% of precious opal. Mexican fire opal and Lightning Ridge black opal are most prized; Rome ranked opal above all.",
+"summary": "Australia supplies ~95% of precious opal.",
+"birthMonths": [
+10
+],
+"simulants": [
+"opalescent glass",
+"synthetic opal (Gilson)"
+]
+},
+{
+"id": "paraiba-tourmaline",
+"name": "Paraíba Tourmaline",
+"color": "#00c0f0",
+"family": "Tourmaline",
+"formula": "Na(Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₃",
+"crystal": "trigonal",
+"hardness": 7.5,
+"hardnessNote": null,
+"wear": "good",
+"sg": 3.06,
+"ri": "1.614-1.666",
+"colors": [
+"Neon Blue",
+"Blue-Green",
+"Violet"
+],
+"colorCause": "Cu²⁺ trace ions cause neon hues (origin premium driver)",
+"pleochroism": "strong",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Original Brazilian Paraíba is scarce; Mozambique material trades at lower premium",
+"disclose": true,
+"origin": [
+"Paraíba, Brazil",
+"Nigeria",
+"Mozambique"
+],
+"story": "Discovered in Paraíba (Brazil) in 1989; copper gives its electric neon blue. Instantly iconic and among the priciest tourmalines.",
+"summary": "Discovered in Paraíba (Brazil) in 1989; copper gives its electric neon blue.",
+"birthMonths": [
+10
+],
+"simulants": [
+"various color-matched stones"
+]
+},
+{
+"id": "pearl",
+"name": "Pearl",
+"color": "#f1ebe0",
+"family": "Organic (calcium carbonate)",
+"formula": "CaCO₃ (aragonite + conchiolin)",
+"crystal": "amorphous",
+"hardness": 2.5,
+"hardnessNote": "Soft — needs careful wear",
+"wear": "delicate",
+"sg": 2.7,
+"ri": "1.52-1.69",
+"colors": [
+"White",
+"Cream",
+"Golden",
+"Black (Tahitian)"
+],
+"colorCause": "Nacre interference and scattering",
+"pleochroism": "none",
+"treatments": [
+"bleaching",
+"dyeing"
+],
+"treatmentNote": "Natural vs cultured needs X-ray; imitations are glass/plastic beads",
+"disclose": true,
+"origin": [
+"Persian Gulf",
+"Tahiti",
+"Japan",
+"Australia"
+],
+"story": "Pearl is the only gem produced by a living creature, symbolising purity for millennia. Persian Gulf naturals and Kokichi Mikimoto's cultured pearls built the modern industry.",
+"summary": "Pearl is the only gem produced by a living creature, symbolising purity for millennia.",
+"birthMonths": [
+6
+],
+"simulants": [
+"glass pearls (Majorica)",
+"shell pearls",
+"plastic pearls"
+]
+},
+{
+"id": "peridot",
+"name": "Peridot",
+"color": "#c6de96",
+"family": "Olivine",
+"formula": "(Mg,Fe)₂SiO₄",
+"crystal": "orthorhombic",
+"hardness": 6.75,
+"hardnessNote": null,
+"wear": "care",
+"sg": 3.28,
+"ri": "1.635-1.690",
+"colors": [
+"Olive green",
+"Yellowish green",
+"Brownish green"
+],
+"colorCause": "Fe²⁺ produces yellow-green to olive-green",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Peridot is typically untreated; rare meteoritic origin commands premium prices",
+"disclose": false,
+"origin": [
+"St. John's Island, Egypt",
+"China",
+"Pakistan",
+"Arizona, USA"
+],
+"story": "Among the oldest gemstones, peridot was Egypt's 'gem of the sun'. China and Pakistan now lead supply.",
+"summary": "Among the oldest gemstones, peridot was Egypt's 'gem of the sun'.",
+"birthMonths": [
+8
+],
+"simulants": [
+"green sapphire",
+"green tourmaline",
+"chrysoberyl",
+"green tsavorite"
+]
+},
+{
+"id": "prehnite",
+"name": "Prehnite",
+"color": "#b9d27a",
+"family": "Phyllosilicate",
+"formula": "Ca₂Al(AlSi₃O₁₀)(OH)₂",
+"crystal": "orthorhombic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.9,
+"ri": "1.611-1.672",
+"colors": [
+"Pale green",
+"Yellow-green",
+"Colorless to white"
+],
+"colorCause": "Fe³⁺ produces pale to yellow-green",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Named for its botryoidal (grape-like) habit; primarily used in pendants and carvings",
+"disclose": false,
+"origin": [
+"South Africa",
+"Australia",
+"China",
+"New Jersey, USA"
+],
+"story": "Prehnite was named for Dutch colonist Hendrik von Prehn — the first mineral named after a person.",
+"summary": "Prehnite was named for Dutch colonist Hendrik von Prehn — the first mineral named after a person.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "pyrite",
+"name": "Pyrite",
+"color": "#b89b4a",
+"family": "Sulfide",
+"formula": "FeS₂",
+"crystal": "cubic",
+"hardness": 6.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 5.01,
+"ri": "1.810-2.024",
+"colors": [
+"Brass-yellow to golden brown"
+],
+"colorCause": "Fe-S charge transfer produces golden-yellow metallic luster",
+"pleochroism": "none",
+"treatments": [
+"surface-coating"
+],
+"treatmentNote": "Known as \"fool's gold,\" often confused with real gold; widely used in decorative jewelry",
+"disclose": true,
+"origin": [
+"Spain",
+"Peru",
+"Illinois, USA"
+],
+"story": "Pyrite 'fool's gold' mimics gold. The Inca made mirrors from it; Aztecs adorned themselves with it.",
+"summary": "Pyrite 'fool's gold' mimics gold.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "quartz-catseye",
+"name": "Quartz Cat's-eye",
+"color": "#c2b48a",
+"family": "Quartz",
+"formula": "SiO2 + crocidolite fibers",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.65,
+"ri": "1.544-1.553",
+"colors": [
+"Yellow-green with cats-eye",
+"Olive green",
+"Brown"
+],
+"colorCause": "Crocidolite asbestos fiber inclusions produce cat's-eye effect",
+"pleochroism": "none",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Distinct from chrysoberyl cat's-eye; quartz cat's-eye has a wider, less distinct eye",
+"disclose": true,
+"origin": [
+"Sri Lanka",
+"India",
+"Brazil"
+],
+"story": "Quartz cat's-eye's chatoyancy comes from parallel needles; cheaper than chrysoberyl but equally charming.",
+"summary": "Quartz cat's-eye's chatoyancy comes from parallel needles; cheaper than chrysoberyl but equally charming.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "rhodochrosite",
+"name": "Rhodochrosite",
+"color": "#b34e83",
+"family": "Carbonate",
+"formula": "MnCO₃",
+"crystal": "trigonal",
+"hardness": 4,
+"hardnessNote": null,
+"wear": "delicate",
+"sg": 3.7,
+"ri": "1.600-1.820",
+"colors": [
+"Rose red",
+"Pink",
+"Pink-white banding"
+],
+"colorCause": "Mn²⁺ produces rose-red color",
+"pleochroism": "weak",
+"treatments": [
+"wax-impregnation"
+],
+"treatmentNote": "Argentina's \"Inca Rose\" is the most famous variety with concentric banding",
+"disclose": true,
+"origin": [
+"Capillitas, Argentina",
+"South Africa",
+"Colorado, USA"
+],
+"story": "Rhodochrosite 'Inca Rose' is Argentina's national stone, its banded pink echoing rose petals.",
+"summary": "Rhodochrosite 'Inca Rose' is Argentina's national stone, its banded pink echoing rose petals.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "rhodonite",
+"name": "Rhodonite",
+"color": "#c25a6a",
+"family": "Pyroxenoid",
+"formula": "MnSiO₃",
+"crystal": "triclinic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 3.68,
+"ri": "1.716-1.752",
+"colors": [
+"Rose-red with black Mn-oxide veining",
+"Pink",
+"Reddish-brown"
+],
+"colorCause": "Mn²⁺ produces pink to rose-red",
+"pleochroism": "weak",
+"treatments": [
+"wax-impregnation"
+],
+"treatmentNote": "Russian \"Rhodonite\" from the Ural Mountains is the most famous source variety",
+"disclose": true,
+"origin": [
+"Urals, Russia",
+"Sweden",
+"Australia",
+"Massachusetts, USA"
+],
+"story": "Rhodonite's pink carries black manganese veining; Russia made grand ornaments and it is the Massachusetts state stone.",
+"summary": "Rhodonite's pink carries black manganese veining; Russia made grand ornaments and it is the Massachusetts state stone.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "rock-crystal",
+"name": "Rock Crystal",
+"color": "#fbfcfd",
+"family": "Quartz (crystalline)",
+"formula": "SiO₂",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.65,
+"ri": "1.544-1.553",
+"colors": [
+"Colorless, transparent"
+],
+"colorCause": "No chromophore elements present",
+"pleochroism": "none",
+"treatments": [
+"heat-treatment",
+"irradiation"
+],
+"treatmentNote": "The most common natural gem material, distributed worldwide; includes rutilated quartz and enhydro varieties",
+"disclose": false,
+"origin": [
+"Brazil",
+"China",
+"Madagascar",
+"Arkansas, USA"
+],
+"story": "Rock crystal was long thought to be frozen ice (Greek 'krystallos'). Distributed worldwide.",
+"summary": "Rock crystal was long thought to be frozen ice (Greek 'krystallos').",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "rose-quartz",
+"name": "Rose Quartz",
+"color": "#ffe3e5",
+"family": "Quartz",
+"formula": "SiO₂",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.65,
+"ri": "1.544-1.553",
+"colors": [
+"Pink",
+"Peach pink",
+"Lavender pink"
+],
+"colorCause": "Ti³⁺ or Al+P color center produces pink",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Typically untreated; widely used in carvings and jewelry; well-formed crystals are rare",
+"disclose": false,
+"origin": [
+"Brazil",
+"Madagascar",
+"South Africa"
+],
+"story": "Rose quartz is the love stone; Egypt and Rome ground it for cosmetics. Large clean crystals are rare.",
+"summary": "Rose quartz is the love stone; Egypt and Rome ground it for cosmetics.",
+"birthMonths": [],
+"simulants": [
+"pink glass",
+"pink chalcedony"
+]
+},
+{
+"id": "ruby",
+"name": "Ruby",
+"color": "#7d0023",
+"family": "Corundum",
+"formula": "Al₂O₃",
+"crystal": "trigonal",
+"hardness": 9,
+"hardnessNote": "Second only to diamond",
+"wear": "great",
+"sg": 4.0,
+"ri": "1.762-1.770",
+"colors": [
+"Pigeon Blood",
+"Cherry Red",
+"Rose Red"
+],
+"colorCause": "Chromium (Cr³⁺) trace ions",
+"pleochroism": "strong",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "GIA notes that rubies with an independent lab report confirming no evidence of heat treatment command a premium due to rarity; an individual stone's value also depends on color, clarity, size, origin, and other treatments.",
+"disclose": true,
+"origin": [
+"Mogok, Myanmar",
+"Mozambique",
+"Thailand"
+],
+"story": "Ruby is the king of coloured gems; Mogok (Myanmar) 'pigeon-blood' stones set the benchmark. Revered in India as the 'lord of gems', it reached Europe along the Silk Road.",
+"summary": "Ruby is the king of coloured gems; Mogok (Myanmar) 'pigeon-blood' stones set the benchmark.",
+"birthMonths": [
+7
+],
+"simulants": [
+"red garnet",
+"red spinel",
+"red tourmaline",
+"glass",
+"synthetic ruby"
+]
+},
+{
+"id": "sapphire",
+"name": "Sapphire",
+"color": "#9aa39a",
+"family": "Corundum",
+"formula": "Al₂O₃",
+"crystal": "trigonal",
+"hardness": 9,
+"hardnessNote": "Second only to diamond",
+"wear": "great",
+"sg": 4.0,
+"ri": "1.762-1.770",
+"colors": [
+"Cornflower Blue",
+"Royal Blue",
+"Padparadscha"
+],
+"colorCause": "Fe²⁺/Ti⁴⁺ (blue); Cr³⁺ (Padparadscha)",
+"pleochroism": "strong",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Heat treatment is industry standard; untreated is rare",
+"disclose": true,
+"origin": [
+"Kashmir",
+"Sri Lanka",
+"Madagascar",
+"Myanmar"
+],
+"story": "Kashmir cornflower blue is the apex of sapphire colour; Sri Lanka is famed for star sapphires. Kate Middleton's sapphire engagement ring reignited global demand.",
+"summary": "Kashmir cornflower blue is the apex of sapphire colour; Sri Lanka is famed for star sapphires.",
+"birthMonths": [
+9
+],
+"simulants": [
+"blue spinel",
+"blue topaz",
+"iolite",
+"tanzanite",
+"synthetic sapphire"
+]
+},
+{
+"id": "serpentine",
+"name": "Serpentine",
+"color": "#6f8f4a",
+"family": "Serpentine group",
+"formula": "Mg₃Si₂O₅(OH)₄",
+"crystal": "monoclinic",
+"hardness": 4.5,
+"hardnessNote": null,
+"wear": "delicate",
+"sg": 2.55,
+"ri": "1.560-1.590",
+"colors": [
+"Yellow-green",
+"Dark green (Xiuyan jade)",
+"Blue-green",
+"White with veining"
+],
+"colorCause": "Fe²⁺ produces green; varying iron content yields different shades",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation",
+"dyeing"
+],
+"treatmentNote": "Xiuyan jade (serpentine jade) from China has been mined for thousands of years; distinct mineral from nephrite",
+"disclose": true,
+"origin": [
+"China",
+"South Africa",
+"California, USA",
+"Cornwall, UK"
+],
+"story": "Serpentine is a jade substitute ('new jade'); named for its snake-skin sheen. California state stone.",
+"summary": "Serpentine is a jade substitute ('new jade'); named for its snake-skin sheen.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "smoky-quartz",
+"name": "Smoky Quartz",
+"color": "#c1a56b",
+"family": "Quartz",
+"formula": "SiO₂",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.65,
+"ri": "1.544-1.553",
+"colors": [
+"Smoky gray",
+"Brown",
+"Black"
+],
+"colorCause": "Al impurity + natural radiation form color center",
+"pleochroism": "weak",
+"treatments": [
+"irradiation"
+],
+"treatmentNote": "Natural smoky quartz forms from nearby radioactive minerals; artificial irradiation can replicate the effect",
+"disclose": true,
+"origin": [
+"Swiss Alps",
+"Brazil",
+"Colorado, USA",
+"Cairngorm, Scotland"
+],
+"story": "Smoky quartz's colour comes from natural radiation; Scotland's Cairngorm was traditional, used in Victorian mourning jewelry.",
+"summary": "Smoky quartz's colour comes from natural radiation; Scotland's Cairngorm was traditional, used in Victorian mourning jewelry.",
+"birthMonths": [],
+"simulants": [
+"smoky topaz (often actually citrine)"
+]
+},
+{
+"id": "sodalite",
+"name": "Sodalite",
+"color": "#2b4a9a",
+"family": "Sodalite (Feldspathoid)",
+"formula": "Na₈(AlSiO₄)₆Cl₂",
+"crystal": "cubic",
+"hardness": 6,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.28,
+"ri": "1.483-1.490",
+"colors": [
+"Deep blue",
+"Light blue with white veining",
+"Violet-blue"
+],
+"colorCause": "S₃⁻ color-center produces blue (same mechanism as lapis lazuli)",
+"pleochroism": "none",
+"treatments": [
+"wax-impregnation",
+"dyeing"
+],
+"treatmentNote": "Often mistaken for lapis lazuli; sodalite has more white veining and less pyrite",
+"disclose": true,
+"origin": [
+"Canada",
+"Brazil",
+"Kola Peninsula, Russia"
+],
+"story": "Sodalite's blue-and-white makes it a budget lapis. Ontario's Bancroft is a leading source.",
+"summary": "Sodalite's blue-and-white makes it a budget lapis.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "sphalerite",
+"name": "Sphalerite",
+"color": "#fce983",
+"family": "Sulfide (zinc blende)",
+"formula": "ZnS",
+"crystal": "cubic",
+"hardness": 3.5,
+"hardnessNote": "Soft, perfect cleavage — collector grade",
+"wear": "delicate",
+"sg": 4.09,
+"ri": "2.37",
+"colors": [
+"Orange-yellow",
+"Red-brown",
+"Green"
+],
+"colorCause": "Iron and colour centres",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Dispersion 0.156 exceeds diamond — 'fire king'; too soft for wear",
+"disclose": false,
+"origin": [
+"Spain",
+"Mexico",
+"USA",
+"China"
+],
+"story": "Sphalerite has the highest dispersion of any gem; its orange crystals look like frozen fire, but it is collector-only due to softness.",
+"summary": "Sphalerite has the highest dispersion of any gem; its orange crystals look like frozen fire, but it is collector-only due to softness.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "spinel",
+"name": "Spinel",
+"color": "#9aa39a",
+"family": "Spinel",
+"formula": "MgAl₂O₄",
+"crystal": "cubic",
+"hardness": 8,
+"hardnessNote": null,
+"wear": "great",
+"sg": 3.6,
+"ri": "1.718",
+"colors": [
+"Jedi Red",
+"Cobalt Blue",
+"Lavender"
+],
+"colorCause": "Cr³⁺ (red); Fe²⁺ (blue); V (varied)",
+"pleochroism": null,
+"treatments": [],
+"treatmentNote": "Spinel is rarely treated, but heat treatment, diffusion treatment, and fracture filling have been documented. If treatment is identified, disclose it as required by applicable local rules and trade practice. Natural/synthetic status and specific treatment cannot be confirmed by appearance alone; consult an independent laboratory report for significant transactions.",
+"disclose": true,
+"origin": [
+"Myanmar",
+"Pamir, Tajikistan",
+"Vietnam"
+],
+"story": "Red spinel was long confused with ruby — Britain's 'Black Prince's Ruby' and 'Timur Ruby' are both spinels. Myanmar's Man Sin yields fine stones.",
+"summary": "Red spinel was long confused with ruby — Britain's 'Black Prince's Ruby' and 'Timur Ruby' are both spinels.",
+"birthMonths": [
+8
+],
+"simulants": [
+"ruby",
+"synthetic spinel"
+]
+},
+{
+"id": "sugilite",
+"name": "Sugilite",
+"color": "#8a3f96",
+"family": "Cyclosilicate",
+"formula": "KNa₂(Fe,Mn,Al)₂Li₃Si₁₂O₃₀",
+"crystal": "hexagonal",
+"hardness": 6.5,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.74,
+"ri": "1.607-1.638",
+"colors": [
+"Purple-red",
+"Violet",
+"Pink-purple"
+],
+"colorCause": "Mn²⁺/Fe³⁺ produces purple-red",
+"pleochroism": "weak",
+"treatments": [],
+"treatmentNote": "Northern Cape, South Africa is the most important source (discovered 1973)",
+"disclose": false,
+"origin": [
+"Wessels, South Africa",
+"Japan",
+"Canada"
+],
+"story": "Sugilite was first found in quantity at Wessels (South Africa) in the 1970s; its royal purple is called the 'love stone'.",
+"summary": "Sugilite was first found in quantity at Wessels (South Africa) in the 1970s; its royal purple is called the 'love stone'.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "sunstone",
+"name": "Sunstone",
+"color": "#e88a4a",
+"family": "Feldspar (Oligoclase / Labradorite)",
+"formula": "(Na,Ca)(Si,Al)₄O₈ + Cu/Fe platelets",
+"crystal": "triclinic",
+"hardness": 6.25,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.64,
+"ri": "1.537-1.547",
+"colors": [
+"Red-orange with golden shimmer",
+"Peach",
+"Yellow-green"
+],
+"colorCause": "Copper/hematite platelets produce aventurescence (see Optical Phenomena — Aventurescence)",
+"pleochroism": "none",
+"treatments": [],
+"treatmentNote": "Oregon sunstone is famous for natural copper platelets that need no enhancement",
+"disclose": false,
+"origin": [
+"Oregon, USA",
+"India",
+"Norway"
+],
+"story": "Sunstone's golden flash (aventurescence) comes from hematite/copper platelets; Oregon copper sunstone is celebrated.",
+"summary": "Sunstone's golden flash (aventurescence) comes from hematite/copper platelets; Oregon copper sunstone is celebrated.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "tanzanite",
+"name": "Tanzanite",
+"color": "#5700dc",
+"family": "Zoisite",
+"formula": "Ca₂Al₃(SiO₄)₃(OH)",
+"crystal": "orthorhombic",
+"hardness": 6.5,
+"hardnessNote": "Relatively brittle",
+"wear": "care",
+"sg": 3.35,
+"ri": "1.691-1.700",
+"colors": [
+"Blue-Violet",
+"Violet-Blue"
+],
+"colorCause": "Vanadium (V³⁺) trace ions",
+"pleochroism": "strong",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Almost all tanzanite is heat-treated to enhance blue-violet",
+"disclose": true,
+"origin": [
+"Merelani Hills, Tanzania"
+],
+"story": "Found near Arusha in 1967 and promoted by Tiffany. With a single source worldwide, it is exceptionally rare.",
+"summary": "Found near Arusha in 1967 and promoted by Tiffany.",
+"birthMonths": [
+12
+],
+"simulants": [
+"sapphire",
+"iolite",
+"synthetic forsterite"
+]
+},
+{
+"id": "tigers-eye",
+"name": "Tiger's Eye",
+"color": "#a8701f",
+"family": "Quartz (pseudomorph)",
+"formula": "SiO₂ (pseudomorph after crocidolite)",
+"crystal": "trigonal",
+"hardness": 7,
+"hardnessNote": null,
+"wear": "good",
+"sg": 2.64,
+"ri": "1.544-1.553",
+"colors": [
+"Golden brown",
+"Blue-gray (Hawk-eye)",
+"Red-brown"
+],
+"colorCause": "Oxidized crocidolite fibers produce golden brown; unoxidized remains blue-gray",
+"pleochroism": "none",
+"treatments": [
+"heat-treatment",
+"dyeing"
+],
+"treatmentNote": "Heat treatment can enhance red-brown; Hawk-eye is the unoxidized variety",
+"disclose": true,
+"origin": [
+"South Africa",
+"Australia",
+"India",
+"Brazil"
+],
+"story": "Tiger's-eye is silicified crocidolite; hawk's-eye and bull's-eye are variants. Roman soldiers wore it as a talisman.",
+"summary": "Tiger's-eye is silicified crocidolite; hawk's-eye and bull's-eye are variants.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "topaz",
+"name": "Topaz",
+"color": "#9aa39a",
+"family": "Topaz",
+"formula": "Al₂SiO₄(F,OH)₂",
+"crystal": "orthorhombic",
+"hardness": 8,
+"hardnessNote": null,
+"wear": "great",
+"sg": 3.54,
+"ri": "1.609-1.643",
+"colors": [
+"Imperial (golden yellow)",
+"Blue",
+"Pink",
+"Colorless",
+"Sherry"
+],
+"colorCause": "Yellow color center; blue / pink color center + irradiation",
+"pleochroism": "weak",
+"treatments": [
+"heat-treatment",
+"irradiation"
+],
+"treatmentNote": "Commercial blue topaz is typically irradiated + heat treated",
+"disclose": true,
+"origin": [
+"Minas Gerais, Brazil",
+"Urals",
+"Utah, USA",
+"Nigeria"
+],
+"story": "Imperial topaz (yellow-orange) is most prized; ancient Egyptians mythologised its sun-island origin. Blue topaz is usually irradiated.",
+"summary": "Imperial topaz (yellow-orange) is most prized; ancient Egyptians mythologised its sun-island origin.",
+"birthMonths": [
+11
+],
+"simulants": [
+"citrine",
+"smoky quartz",
+"blue spinel"
+]
+},
+{
+"id": "tourmaline",
+"name": "Tourmaline",
+"color": "#9aa39a",
+"family": "Elbaite (tourmaline group)",
+"formula": "Na(Li,Al)₃Al₆(BO₃)₃Si₆O₁₈(OH)₃",
+"crystal": "trigonal",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 3.06,
+"ri": "1.614-1.666",
+"colors": [
+"Pink",
+"Green",
+"Blue",
+"Bi-color (watermelon)",
+"Black"
+],
+"colorCause": "Transition metals (Fe, Mn, Ti, Cu) produce diverse colors",
+"pleochroism": "strong",
+"treatments": [
+"heat-treatment",
+"irradiation"
+],
+"treatmentNote": "Heat improves color; irradiation deepens light varieties",
+"disclose": true,
+"origin": [
+"Brazil",
+"Afghanistan",
+"Mozambique",
+"Maine / California, USA"
+],
+"story": "Tourmaline shows the widest colour range of any gem; watermelon bicolour is prized. Sinhalese for 'mixed coloured stone'.",
+"summary": "Tourmaline shows the widest colour range of any gem; watermelon bicolour is prized.",
+"birthMonths": [
+10
+],
+"simulants": [
+"various color-matched stones"
+]
+},
+{
+"id": "tsavorite-garnet",
+"name": "Tsavorite Garnet",
+"color": "#008745",
+"family": "Garnet",
+"formula": "Ca₃Al₂(SiO₄)₃",
+"crystal": "cubic",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 3.61,
+"ri": "1.739-1.744",
+"colors": [
+"Forest Green",
+"Grass Green"
+],
+"colorCause": "V³⁺ and Cr³⁺ trace ions",
+"pleochroism": null,
+"treatments": [],
+"treatmentNote": "No treatment needed; scarcity from small Kenya/Tanzania veins",
+"disclose": false,
+"origin": [
+"Kenya",
+"Tanzania"
+],
+"story": "Discovered in Kenya in 1967 by Campbell Bridges; named by Tiffany for Tsavo National Park. Green rivaling emerald with better durability.",
+"summary": "Discovered in Kenya in 1967 by Campbell Bridges; named by Tiffany for Tsavo National Park.",
+"birthMonths": [],
+"simulants": []
+},
+{
+"id": "turquoise",
+"name": "Turquoise",
+"color": "#36b6b0",
+"family": "Hydrous copper aluminium phosphate",
+"formula": "CuAl₆(PO₄)₄(OH)₈·4H₂O",
+"crystal": "triclinic",
+"hardness": 6,
+"hardnessNote": null,
+"wear": "care",
+"sg": 2.7,
+"ri": "1.61-1.65",
+"colors": [
+"Sky blue",
+"Blue-green",
+"Green"
+],
+"colorCause": "Cu blue, Fe green",
+"pleochroism": "weak",
+"treatments": [
+"stabilisation",
+"dyeing"
+],
+"treatmentNote": "China-blue 'Sleeping Beauty' priciest; stabilisation common",
+"disclose": true,
+"origin": [
+"Hubei, China",
+"Nishapur, Iran",
+"Arizona, USA",
+"Mexico"
+],
+"story": "Turquoise is among the oldest gems — sacred to Egyptian pharaohs, Native Americans, and Tibetan culture.",
+"summary": "Turquoise is among the oldest gems — sacred to Egyptian pharaohs, Native Americans, and Tibetan culture.",
+"birthMonths": [
+12
+],
+"simulants": [
+"dyed howlite",
+"magnesite (dyed)",
+"imitation turquoise",
+"chrysocolla"
+]
+},
+{
+"id": "zircon",
+"name": "Zircon",
+"color": "#9aa39a",
+"family": "Zircon",
+"formula": "ZrSiO₄",
+"crystal": "tetragonal",
+"hardness": 7.25,
+"hardnessNote": null,
+"wear": "good",
+"sg": 4.65,
+"ri": "1.810-2.024",
+"colors": [
+"Blue (heated)",
+"Golden yellow",
+"Colorless",
+"Honey",
+"Red"
+],
+"colorCause": "U/Th radiation damage + transition metal coloration; natural blue is rare and typically requires heating",
+"pleochroism": "weak",
+"treatments": [
+"heat-treatment"
+],
+"treatmentNote": "Commercial blue zircon is usually heat-treated brown-yellow rough; not to be confused with cubic zirconia (CZ)",
+"disclose": true,
+"origin": [
+"Cambodia",
+"Sri Lanka",
+"Thailand",
+"Australia"
+],
+"story": "Zircon is among Earth's oldest minerals (uranium dating). Heat-treated blue zircon was a Victorian favourite.",
+"summary": "Zircon is among Earth's oldest minerals (uranium dating).",
+"birthMonths": [
+12
+],
+"simulants": [
+"diamond (colorless zircon historically)",
+"cubic zirconia (CZ — different material)"
+]
+}
+]

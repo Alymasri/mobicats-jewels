@@ -30,10 +30,10 @@ function el(tag, attrs = {}, ...kids) {
 const brand = document.querySelector(".brand");
 brand.replaceChildren(
   el(
-    "div",
-    { class: "rs-brand" },
+    "a",
+    { class: "rs-brand", href: import.meta.env.BASE_URL, "aria-label": "Back to Gem Studio home" },
     el("span", { class: "rs-mark brand-mark", "aria-hidden": "true" }),
-    el("div", {}, el("h1", { text: "Ring Studio" }), el("small", { text: "Design your ring in 3D" })),
+    el("div", {}, el("h1", { text: "Ring Studio" }), el("small", { text: "‹ Gem Studio home" })),
   ),
 );
 

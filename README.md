@@ -1,19 +1,26 @@
-# Ring Studio
+# Gem Studio
 
-A simpler, guided version of the open-source 3D ring designer **Mobicat’s Jewels**, made for shoppers and jewellery brands.
+One simple app for gems and jewellery, built from five open-source projects and redesigned to be easy for shoppers and jewellery brands. It installs on a phone as an app (open the site in Chrome, then **Add to Home screen**).
 
-**What changed in this version**
+| Section | Page | What it does | Built from (MIT) |
+|---|---|---|---|
+| Home | `index.html` | Sparkling 3D diamond ring and shortcuts | [Diamond Shader Lab](https://github.com/ehsanwwe/diamond-shader-lab) |
+| Ring Studio | `ring.html` | Design a ring in four steps: style, stone, shape & size, metal; try it on | [Mobicat’s Jewels](https://github.com/shaarmander/mobicats-jewels) |
+| Gemstones | `gems.html` | 60 gemstones with everyday-wear rating, colours, treatments, origins | [GemAtlas](https://github.com/cang-ge/gematlas) + [Jewelry Hallmark Reference](https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference) |
+| Diamond guide | `diamonds.html` | Size by carat, how to check a grading report, lab-grown grading, 88 terms | [diamond-mcp](https://github.com/JacobiusMakes/diamond-mcp) |
+| Quick reference | `reference.html` | Hallmark lookup (750, 925…), gold karats, birthstones, gem labs | [Jewelry Hallmark Reference](https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference) |
 
-- Four plain steps instead of many panels: **Style → Stone → Shape & size → Metal → Done**.
-- Gemstones, cuts, styles and metals are picked right inside each step, with clear labels.
-- Expert tools (band shaping, lighting, camera, materials estimate) are tucked behind **More options**.
-- Phone layout: the ring stays on top, the steps sit in a bottom sheet you can fold away.
-- A summary step with **Try it on**, **Copy link** and **Save a picture**.
-- Runs as a static site on GitHub Pages (see `.github/workflows/pages.yml`). Share links are plain design links, so no server is needed.
+**Ring Studio changes:** four guided steps instead of many panels, choices inside each step, expert tools behind **More options**, phone bottom sheet, summary step with try-on, copy link and save picture.
 
-## Credits and licence
+**Data:** the gem, diamond and reference data in `src/data/` were extracted from the projects above. GemAtlas photos were left out because not every image has its own licence record; stones are shown as colour swatches. Two diamond-mcp entries that promote its publisher were left out, along with its shop links.
 
-Built on [Mobicat’s Jewels](https://github.com/shaarmander/mobicats-jewels) by shaarmander, released under the MIT licence. The original copyright and licence notice are kept in `LICENSE`, as the licence requires. Everything below this line is the original project’s README.
+**Publishing:** `.github/workflows/pages.yml` builds the site and publishes it to GitHub Pages on every push to `main`.
+
+## Credits and licences
+
+All five source projects are MIT-licensed. Their copyright and licence notices are kept: `LICENSE` (Mobicat’s Jewels) and `src/sparkle/LICENSE-diamond-shader-lab`; GemAtlas, diamond-mcp and Jewelry Hallmark Reference are credited above and in the app footer. Studio lighting for the home ring: “Afrikaans Church Interior” HDRI from Poly Haven (CC0). General education only, not an appraisal.
+
+The original Mobicat’s Jewels README follows.
 
 ---
 

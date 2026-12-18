@@ -1,15 +1,25 @@
 {
-  "name": "Ring Studio",
-  "short_name": "Ring Studio",
-  "description": "Design your ring in 3D in four easy steps.",
+  "name": "Gem Studio",
+  "short_name": "Gem Studio",
+  "description": "Design a ring in 3D, explore gemstones, learn about diamonds and look up hallmarks.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#e1e2da",
-  "theme_color": "#e1e2da",
+  "background_color": "#e9e9e1",
+  "theme_color": "#e9e9e1",
   "icons": [
-    { "src": "app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }

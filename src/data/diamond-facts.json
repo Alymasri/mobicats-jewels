@@ -1,0 +1,81 @@
+{
+ "verify": {
+  "never_claim": "This dataset and its tools never verify a report themselves. Verification only counts on the grading lab's own site.",
+  "checklist": [
+   "Confirm the report number on the grading lab's own verification site, not on a screenshot and not on a seller's PDF.",
+   "Match the girdle inscription on the stone to the report number, where the stone is inscribed.",
+   "Match the measurements and carat weight on the report to the stone in front of you."
+  ],
+  "labs": {
+   "GIA": {
+    "full_name": "Gemological Institute of America",
+    "verify_url": "https://www.gia.edu/report-check",
+    "source": "GIA Report Check page, gia.edu",
+    "date": "2026-07-10"
+   },
+   "IGI": {
+    "full_name": "International Gemological Institute",
+    "verify_url": "https://www.igi.org/Verify-Your-Report/",
+    "source": "IGI report verification page, igi.org (Verify Your Report; the capitalized path is the one IGI serves without a challenge page)",
+    "date": "2026-09-08"
+   },
+   "GCAL": {
+    "full_name": "Gem Certification & Assurance Lab (GCAL by Sarine)",
+    "verify_url": "https://www.gcalusa.com/certificate-search.html",
+    "source": "GCAL certificate search page, gcalusa.com",
+    "date": "2026-07-10"
+   }
+  }
+ },
+ "faceup": {
+  "anchors": {
+   "round": {
+    "length": 6.5,
+    "width": 6.5
+   },
+   "oval": {
+    "length": 8.0,
+    "width": 5.5
+   },
+   "emerald": {
+    "length": 7.0,
+    "width": 5.0
+   }
+  },
+  "note": "Approximate figures based on typical proportions. Cut proportions vary from stone to stone, so verify a specific stone's measurements on its grading report."
+ },
+ "labGrown": {
+  "as_of": "2026-09-08",
+  "items": [
+   {
+    "organization": "GIA",
+    "claim": "GIA no longer issues full 4C grades for Lab Grown Diamonds. Since 2025-10-01 it describes them with Premium and Standard tiers.",
+    "effective_date": "2025-10-01",
+    "source": "GIA, gia.edu",
+    "source_date": "2025-10-01"
+   },
+   {
+    "organization": "IGI",
+    "claim": "IGI issues full 4C grading reports for Lab Grown Diamonds and is the largest grader of Lab Grown Diamonds.",
+    "source": "IGI, igi.org",
+    "source_date": "2026-07-10"
+   },
+   {
+    "organization": "HRD Antwerp",
+    "claim": "HRD Antwerp announced in June 2025 that, as of 2026, it no longer issues quality certificates for loose Lab Grown Diamonds; jewelry containing them can still be certified.",
+    "effective_date": "2026",
+    "source": "HRD Antwerp / AWDC announcement",
+    "source_date": "2025-06-18",
+    "source_url": "https://www.awdc.be/news/news/world-first-antwerp-diamond-lab-hrd-becomes-first-world-end-quality-certification-loose"
+   },
+   {
+    "organization": "FTC (United States)",
+    "claim": "Under the FTC Jewelry Guides (16 CFR 23.12, revised 2018-07-24) a laboratory-grown diamond is a diamond, and marketers must clearly disclose that it is laboratory-grown.",
+    "source": "FTC Jewelry Guides, 16 CFR 23.12",
+    "source_date": "2018-07-24",
+    "source_url": "https://www.law.cornell.edu/cfr/text/16/23.12"
+   }
+  ],
+  "note": "The grading landscape changes. Each lab's own site is the current authority. This dataset gets corrected when the landscape moves."
+ }
+}

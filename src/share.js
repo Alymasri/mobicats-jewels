@@ -41,7 +41,7 @@ export function designLink(studio) {
   }
   for (const [name, gem] of studio.accentOverrides)
     p.append("stone", name + ":" + gem);
-  const url = new URL(import.meta.env.BASE_URL, location.origin);
+  const url = new URL(import.meta.env.BASE_URL + "ring.html", location.origin);
   url.search = "";
   url.hash = p.toString();
   return url.href;

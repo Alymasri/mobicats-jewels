@@ -1,0 +1,117 @@
+// Shared top bar, bottom navigation, helpers and detail sheet for Gem Studio pages.
+import "./shell.css";
+
+export const BASE = import.meta.env.BASE_URL;
+
+const icons = {
+  home: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',
+  ring: '<circle cx="12" cy="15" r="6"/><path d="M9 6l3-3 3 3-3 3z"/>',
+  gems: '<path d="M6 4h12l3 5-9 11L3 9z"/><path d="M3 9h18M9 4l3 16 3-16"/>',
+  diamond: '<path d="M12 3l8 6-8 12-8-12z"/><path d="M4 9h16"/>',
+  book: '<path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/>',
+};
+export const navItems = [
+  ["home", "Home", ""],
+  ["ring", "Ring", "ring.html"],
+  ["gems", "Gems", "gems.html"],
+  ["diamond", "Diamonds", "diamonds.html"],
+  ["book", "Reference", "reference.html"],
+];
+
+export function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === "class") n.className = v;
+    else if (k === "text") n.textContent = v;
+    else if (k === "html") n.innerHTML = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else n.setAttribute(k, v === true ? "" : v);
+  }
+  n.append(...kids.flat().filter((k) => k != null && k !== false));
+  return n;
+}
+
+export function shell(current) {
+  const top = el(
+    "header",
+    { class: "gs-top" },
+    el("a", { href: BASE, "aria-label": "Gem Studio home" }, el("span", { class: "gs-mark" }), el("h1", { text: "Gem Studio" })),
+  );
+  const nav = el("nav", { class: "gs-nav", "aria-label": "Sections" });
+  for (const [icon, label, href] of navItems) {
+    nav.append(
+      el(
+        "a",
+        { href: BASE + href, "aria-current": icon === current ? "page" : null },
+        el("span", { html: `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[icon]}</svg>` }),
+        label,
+      ),
+    );
+  }
+  document.body.prepend(top);
+  document.body.append(nav);
+}
+
+// A bottom sheet (phones) / centred dialog (desktop) for details.
+export function sheet(title, ...content) {
+  const close = () => {
+    wrap.remove();
+    document.removeEventListener("keydown", onKey);
+    last?.focus?.();
+  };
+  const onKey = (e) => e.key === "Escape" && close();
+  const last = document.activeElement;
+  const closeBtn = el("button", { class: "gs-close", "aria-label": "Close", text: "×", onclick: close });
+  const wrap = el(
+    "div",
+    { class: "gs-sheet", role: "dialog", "aria-modal": "true", "aria-label": title, onclick: (e) => e.target === wrap && close() },
+    el("div", { class: "gs-sheet-body" }, el("div", { class: "gs-sheet-head" }, el("h2", { text: title }), closeBtn), ...content),
+  );
+  document.body.append(wrap);
+  document.addEventListener("keydown", onKey);
+  closeBtn.focus();
+  return close;
+}
+
+export function facts(rows) {
+  return el(
+    "dl",
+    { class: "gs-facts" },
+    rows.filter(([, v]) => v != null && v !== "" && !(Array.isArray(v) && !v.length)).flatMap(([k, v]) => [
+      el("dt", { text: k }),
+      el("dd", { text: Array.isArray(v) ? v.join(", ") : String(v) }),
+    ]),
+  );
+}
+
+export function paragraphs(text) {
+  return el("div", { class: "gs-body" }, ...String(text || "").split(/\n\s*\n/).map((p) => el("p", { text: p.trim() })));
+}
+
+export function chips(options, onChange, start = options[0][0]) {
+  let value = start;
+  const box = el("div", { class: "gs-chips", role: "group" });
+  for (const [id, label] of options) {
+    box.append(
+      el("button", {
+        type: "button",
+        "aria-pressed": String(id === value),
+        text: label,
+        onclick: () => {
+          value = id;
+          for (const b of box.children) b.setAttribute("aria-pressed", String(b.textContent === label));
+          onChange(id);
+        },
+      }),
+    );
+  }
+  return box;
+}
+
+export function footer(...lines) {
+  return el("footer", { class: "gs-foot" }, ...lines.map((l) => el("p", { html: l })));
+}
+
+export const credits =
+  'Built on open-source (MIT) projects: <a href="https://github.com/shaarmander/mobicats-jewels">Mobicat’s Jewels</a>, <a href="https://github.com/cang-ge/gematlas">GemAtlas</a>, <a href="https://github.com/JacobiusMakes/diamond-mcp">diamond-mcp</a>, <a href="https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference">Jewelry Hallmark Reference</a> and <a href="https://github.com/ehsanwwe/diamond-shader-lab">Diamond Shader Lab</a>. General education only, not an appraisal. Always check a real stone with a gem lab.';
