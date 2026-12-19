@@ -1,0 +1,582 @@
+{
+ "alexandrite": {
+  "file": "Alexandrite 26.75ctsCropped.jpg",
+  "author": "Aleksandrit (Wikimedia Commons user)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Alexandrite_26.75ctsCropped.jpg",
+  "w": 699,
+  "h": 643,
+  "cropped": false
+ },
+ "amazonite": {
+  "file": "Amazonite specimen (polished) arp.jpg",
+  "author": "Adrian Pingstone",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Amazonite_specimen_(polished)_arp.jpg",
+  "w": 921,
+  "h": 1200,
+  "cropped": false
+ },
+ "amber": {
+  "file": "Tumble-polished Baltic amber 2.jpg",
+  "author": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tumble-polished_Baltic_amber_2.jpg",
+  "w": 1200,
+  "h": 901,
+  "cropped": false
+ },
+ "amethyst": {
+  "file": "Amethystetaille.jpg",
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amethystetaille.jpg",
+  "w": 1200,
+  "h": 959,
+  "cropped": false
+ },
+ "apatite": {
+  "file": "Apatite taillée.jpg",
+  "author": "Didier Descouens",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Apatite_taill%C3%A9e.jpg",
+  "w": 1200,
+  "h": 877,
+  "cropped": false
+ },
+ "aquamarine": {
+  "file": "Beryl-122416.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beryl-122416.jpg",
+  "w": 672,
+  "h": 800,
+  "cropped": false
+ },
+ "aventurine-quartz": {
+  "file": "AventurinGeschliffen.jpg",
+  "author": "Simon Eugster",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:AventurinGeschliffen.jpg",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "chalcedony": {
+  "file": "Chalcedony cut.jpg",
+  "author": "Eurico Zimbres Zimbres",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chalcedony_cut.jpg",
+  "w": 500,
+  "h": 578,
+  "cropped": false
+ },
+ "charoite": {
+  "file": "Charoite - tumble polished stone.jpg",
+  "author": "Ra'ike",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Charoite_-_tumble_polished_stone.jpg",
+  "w": 500,
+  "h": 436,
+  "cropped": false
+ },
+ "chrysoberyl": {
+  "file": "Cymophane.jpg",
+  "author": "Gemshare at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Cymophane.jpg",
+  "w": 500,
+  "h": 371,
+  "cropped": false
+ },
+ "chrysoprase": {
+  "file": "Chrysoprase (Australia) 1.jpg",
+  "author": "James St. John",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chrysoprase_(Australia)_1.jpg",
+  "w": 960,
+  "h": 654,
+  "cropped": false
+ },
+ "citrine": {
+  "file": "Citrin cut.jpg",
+  "author": "Wela49 (Wikimedia Commons user)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Citrin_cut.jpg",
+  "w": 563,
+  "h": 482,
+  "cropped": false
+ },
+ "coral": {
+  "file": "Corallium rubrum (polished precious red coral) 2.jpg",
+  "author": "James St. John",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Corallium_rubrum_(polished_precious_red_coral)_2.jpg",
+  "w": 960,
+  "h": 610,
+  "cropped": false
+ },
+ "diamond": {
+  "file": "Oval Diamond (GeoDIL number - 2725).jpg",
+  "author": "Darla Sondrol",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Oval_Diamond_(GeoDIL_number_-_2725).jpg",
+  "w": 500,
+  "h": 692,
+  "cropped": false
+ },
+ "dioptase": {
+  "file": "Dioptase-121925.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dioptase-121925.jpg",
+  "w": 500,
+  "h": 419,
+  "cropped": false
+ },
+ "emerald": {
+  "file": "5 Emeralds from Colombia.JPG",
+  "author": "Mauro Cateb",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:5_Emeralds_from_Colombia.JPG",
+  "w": 960,
+  "h": 878,
+  "cropped": false
+ },
+ "fluorite": {
+  "file": "Fluorite-121668.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fluorite-121668.jpg",
+  "w": 500,
+  "h": 452,
+  "cropped": false
+ },
+ "garnet-almandine": {
+  "file": "Almandine-163762.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Almandine-163762.jpg",
+  "w": 500,
+  "h": 478,
+  "cropped": false
+ },
+ "garnet-demantoid": {
+  "file": "Andradite-216055.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andradite-216055.jpg",
+  "w": 675,
+  "h": 653,
+  "cropped": false
+ },
+ "garnet-pyrope": {
+  "file": "Pyrope-260132.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pyrope-260132.jpg",
+  "w": 725,
+  "h": 750,
+  "cropped": false
+ },
+ "garnet-spessartine": {
+  "file": "Garnet-Group-Spessartine-185963.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Garnet-Group-Spessartine-185963.jpg",
+  "w": 500,
+  "h": 340,
+  "cropped": false
+ },
+ "heliodor": {
+  "file": "Goldberyll 2x geschliffen aus Mosambik und Brasilien.jpg",
+  "author": "Ra'ike",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Goldberyll_2x_geschliffen_aus_Mosambik_und_Brasilien.jpg",
+  "w": 300,
+  "h": 300,
+  "cropped": true
+ },
+ "iolite": {
+  "file": "Cordierite-383423.jpg",
+  "author": "John Sobolewski (JSS)",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cordierite-383423.jpg",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "jadeite": {
+  "file": "Chinese jadeite buttons.jpg",
+  "author": "User Hadal on en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Chinese_jadeite_buttons.jpg",
+  "w": 500,
+  "h": 549,
+  "cropped": false
+ },
+ "kunzite": {
+  "file": "Spodumene-152468.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spodumene-152468.jpg",
+  "w": 500,
+  "h": 375,
+  "cropped": false
+ },
+ "kyanite": {
+  "file": "Kyanite-154995.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kyanite-154995.jpg",
+  "w": 500,
+  "h": 560,
+  "cropped": false
+ },
+ "labradorite": {
+  "file": "Spectrolite (gem-quality labradorite plagioclase feldspar).jpg",
+  "author": "James St. John",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spectrolite_(gem-quality_labradorite_plagioclase_feldspar).jpg",
+  "w": 960,
+  "h": 838,
+  "cropped": false
+ },
+ "lapis-lazuli": {
+  "file": "Lapis lazuli (49166032336).jpg",
+  "author": "James St. John",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lapis_lazuli_(49166032336).jpg",
+  "w": 960,
+  "h": 687,
+  "cropped": false
+ },
+ "malachite": {
+  "file": "Malachite-41365.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Malachite-41365.jpg",
+  "w": 750,
+  "h": 502,
+  "cropped": false
+ },
+ "moonstone": {
+  "file": "Natural Blue Moonstone loose gemstone.jpg",
+  "author": "Gemsphoto",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Natural_Blue_Moonstone_loose_gemstone.jpg",
+  "w": 960,
+  "h": 651,
+  "cropped": false
+ },
+ "morganite": {
+  "file": "Beryl-169815.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beryl-169815.jpg",
+  "w": 500,
+  "h": 485,
+  "cropped": false
+ },
+ "nephrite": {
+  "file": "Ferro-aktinolite-Tremolite Series (Variety Nephrite)-275493.jpg",
+  "author": "Kelly Nash",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ferro-aktinolite-Tremolite_Series_(Variety_Nephrite)-275493.jpg",
+  "w": 500,
+  "h": 464,
+  "cropped": false
+ },
+ "obsidian": {
+  "file": "13 years of Russian Wikinews in Moscow 18.jpg",
+  "author": "Krassotkin",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:13_years_of_Russian_Wikinews_in_Moscow_18.jpg",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "opal": {
+  "file": "10 7cts Brazilian Crystal Opal.jpg",
+  "author": "Daniel Mekis",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:10_7cts_Brazilian_Crystal_Opal.jpg",
+  "w": 640,
+  "h": 480,
+  "cropped": false
+ },
+ "pearl": {
+  "file": "Earrings 1.JPG",
+  "author": "Mauro Cateb",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Earrings_1.JPG",
+  "w": 960,
+  "h": 1119,
+  "cropped": false
+ },
+ "peridot": {
+  "file": "Chryzolit (perydot, oliwin) - Kohestan, Pakistan. 01.JPG",
+  "author": "Elade53",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Chryzolit_(perydot,_oliwin)_-_Kohestan,_Pakistan._01.JPG",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "prehnite": {
+  "file": "Chrysocolla-Prehnite-182561.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chrysocolla-Prehnite-182561.jpg",
+  "w": 500,
+  "h": 350,
+  "cropped": false
+ },
+ "pyrite": {
+  "file": "Pyrite-119179.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pyrite-119179.jpg",
+  "w": 500,
+  "h": 485,
+  "cropped": false
+ },
+ "rhodochrosite": {
+  "file": "Rodocrosita 2.jpg",
+  "author": "Javier Conles",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rodocrosita_2.jpg",
+  "w": 803,
+  "h": 1200,
+  "cropped": false
+ },
+ "rhodonite": {
+  "file": "Rhodonite - tumble polished stone.jpg",
+  "author": "Ra'ike",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhodonite_-_tumble_polished_stone.jpg",
+  "w": 960,
+  "h": 652,
+  "cropped": false
+ },
+ "rock-crystal": {
+  "file": "Faceted rock crystal briolette 2.jpg",
+  "author": "W.carter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Faceted_rock_crystal_briolette_2.jpg",
+  "w": 960,
+  "h": 960,
+  "cropped": false
+ },
+ "rose-quartz": {
+  "file": "Estonian Museum of Natural History Specimen No 201835 photo (g27 g27-168 jpg).jpg",
+  "author": "Kaarel Tiidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Estonian_Museum_of_Natural_History_Specimen_No_201835_photo_(g27_g27-168_jpg).jpg",
+  "w": 960,
+  "h": 640,
+  "cropped": false
+ },
+ "ruby": {
+  "file": "Heat-treated ruby.jpg",
+  "author": "Mauro Cateb",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Heat-treated_ruby.jpg",
+  "w": 500,
+  "h": 416,
+  "cropped": false
+ },
+ "sapphire": {
+  "file": "Point-25 rectangular and shallow cut Yogo sapphire.jpg",
+  "author": "Tim1965",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Point-25_rectangular_and_shallow_cut_Yogo_sapphire.jpg",
+  "w": 960,
+  "h": 948,
+  "cropped": false
+ },
+ "serpentine": {
+  "file": "Antigorite (variety Bowenite)-346846.jpg",
+  "author": "John Krygier",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Antigorite_(variety_Bowenite)-346846.jpg",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "smoky-quartz": {
+  "file": "Smoky Quartz - Faceted gem of Smoky Quartz from Czech Republic.jpg",
+  "author": "AdamStejskal",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Smoky_Quartz_-_Faceted_gem_of_Smoky_Quartz_from_Czech_Republic.jpg",
+  "w": 960,
+  "h": 640,
+  "cropped": false
+ },
+ "sodalite": {
+  "file": "1Sodalit.jpeg",
+  "author": "Adam Ognisty",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1Sodalit.jpeg",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "sphalerite": {
+  "file": "Etoile d'Asturies, sphalerite.jpg",
+  "author": "Bergminer",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Etoile_d%27Asturies,_sphalerite.jpg",
+  "w": 500,
+  "h": 452,
+  "cropped": false
+ },
+ "spinel": {
+  "file": "Spinel-130087.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinel-130087.jpg",
+  "w": 500,
+  "h": 427,
+  "cropped": false
+ },
+ "sugilite": {
+  "file": "Sugilith geschliffen.jpg",
+  "author": "Simon Eugster",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sugilith_geschliffen.jpg",
+  "w": 960,
+  "h": 720,
+  "cropped": false
+ },
+ "sunstone": {
+  "file": "Heliolite.jpg",
+  "author": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Heliolite.jpg",
+  "w": 960,
+  "h": 737,
+  "cropped": false
+ },
+ "tanzanite": {
+  "file": "Zoisite-21725.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zoisite-21725.jpg",
+  "w": 500,
+  "h": 437,
+  "cropped": false
+ },
+ "tigers-eye": {
+  "file": "2010 - tigers eye.jpg",
+  "author": "Doronenko",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010_-_tigers_eye.jpg",
+  "w": 960,
+  "h": 746,
+  "cropped": false
+ },
+ "topaz": {
+  "file": "3,000 carat topaz (25747130898).jpg",
+  "author": "Thomas Quine",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:3,000_carat_topaz_(25747130898).jpg",
+  "w": 960,
+  "h": 640,
+  "cropped": false
+ },
+ "tourmaline": {
+  "file": "Tourmaline-121240.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tourmaline-121240.jpg",
+  "w": 600,
+  "h": 439,
+  "cropped": false
+ },
+ "tsavorite-garnet": {
+  "file": "Grossular-Graphite-34583.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grossular-Graphite-34583.jpg",
+  "w": 500,
+  "h": 442,
+  "cropped": false
+ },
+ "turquoise": {
+  "file": "Turq mcGuin bunker.jpg",
+  "author": "Reno Chris at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Turq_mcGuin_bunker.jpg",
+  "w": 960,
+  "h": 706,
+  "cropped": false
+ },
+ "zircon": {
+  "file": "Zircon-dtn1a.jpg",
+  "author": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zircon-dtn1a.jpg",
+  "w": 581,
+  "h": 600,
+  "cropped": false
+ }
+}

@@ -1,6 +1,7 @@
 import { shell, el, BASE, footer, credits, tr, photo } from "./shell.js";
 import { gemName } from "./i18n.js";
 import gems from "../data/gems.json";
+import { gemThumb } from "./gemphoto.js";
 import "./home.css";
 
 shell("home");
@@ -65,7 +66,7 @@ const gd = gems[day % gems.length];
 const gotd = el(
   "a",
   { class: "home-gotd gs-card", href: BASE + "gems.html#" + gd.id },
-  el("span", { class: "gs-gem", style: `--stone:${gd.color};width:54px;height:54px` }),
+  gemThumb(gd, "home-gotd-thumb"),
   el("span", {}, el("small", { text: tr("Gem of the day", "حجر اليوم") }), el("h3", { text: gemName(gd) }), el("p", { dir: "auto", lang: "en", text: gd.summary })),
 );
 app.append(hero, grid, gotd, footer(credits(), tr("Photos are illustrations made with Higgsfield AI, not real products.", "الصور توضيحية مصنوعة بالذكاء الاصطناعي Higgsfield، وليست منتجات حقيقية.")));

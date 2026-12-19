@@ -2,6 +2,7 @@ import { shell, el, sheet, facts, paragraphs, chips, footer, credits, BASE, tr, 
 import { gemName, month } from "./i18n.js";
 import { careFor } from "./content/guides.js";
 import gems from "../data/gems.json";
+import { gemThumb, gemHero, hasPhoto } from "./gemphoto.js";
 
 shell("gems");
 const app = document.getElementById("app");
@@ -62,7 +63,7 @@ const search = el(
     },
   }),
 );
-const grid = el("div", { class: "gs-grid" });
+const grid = el("div", { class: "gm-grid" });
 const count = el("p", { class: "gs-count", role: "status" });
 
 app.append(
@@ -78,7 +79,7 @@ app.append(
   }),
   count,
   grid,
-  footer(tr("Gem facts: GemAtlas and Jewelry Hallmark Reference (MIT). Care tips follow GIA guidance. ", "معلومات الأحجار: GemAtlas وJewelry Hallmark Reference (MIT). ونصائح العناية مستندة إلى إرشادات GIA. ") + credits()),
+  footer(tr("Gem facts: GemAtlas and Jewelry Hallmark Reference (MIT). Care tips follow GIA guidance. ", "معلومات الأحجار: GemAtlas وJewelry Hallmark Reference (MIT). ونصائح العناية مستندة إلى إرشادات GIA. ") + credits(), tr("Gem photos: real stones photographed by Wikimedia Commons contributors. Each photo shows one example (resized, a few cropped); the photographer and licence are under it when you open a gem. Quartz cat’s-eye and Paraíba tourmaline have no free photo yet.", "صور الأحجار: أحجار حقيقية صوّرها مساهمون في ويكيميديا كومنز. كل صورة مثال واحد (بحجم مصغّر وبعضها مقصوص)، واسم المصوّر والترخيص تحتها عند فتح الحجر. لا توجد بعد صورة حرّة لعين القط الكوارتزية وتورمالين بارايبا.")),
 );
 
 function matches(g) {
@@ -99,11 +100,11 @@ function render() {
     ...list.map((g) =>
       el(
         "button",
-        { class: "gs-card gs-item", type: "button", onclick: () => open(g) },
-        el("span", { class: "gs-gem", style: `--stone:${g.color}` }),
+        { class: "gs-card gm-card", type: "button", onclick: () => open(g) },
+        gemThumb(g),
         el(
           "span",
-          {},
+          { class: "gm-card-body" },
           el("h3", { text: gemName(g) }),
           el("p", { text: g.colors.slice(0, 3).join(" · ") }),
           el("span", { class: `gs-tag wear-${g.wear}`, text: wearText[g.wear][0] }),
@@ -121,10 +122,11 @@ export function open(g) {
   const care = careFor(g);
   const close = sheet(
     gemName(g),
+    gemHero(g),
     el(
       "div",
       { style: "display:flex;gap:14px;align-items:center;margin:6px 0 4px" },
-      el("span", { class: "gs-gem", style: `--stone:${g.color};width:56px;height:56px` }),
+      hasPhoto(g) ? null : el("span", { class: "gs-gem", style: `--stone:${g.color};width:56px;height:56px` }),
       el(
         "div",
         {},
@@ -190,7 +192,7 @@ function compare(a = gems.find((g) => g.id === "ruby"), b = gems.find((g) => g.i
       el(
         "table",
         { class: "gs-table gm-cmp" },
-        el("thead", {}, el("tr", {}, el("th", {}), ...[a, b].map((g) => el("th", {}, el("span", { class: "gs-gem", style: `--stone:${g.color};width:28px;height:28px;display:inline-block;vertical-align:middle;margin-inline-end:6px` }), gemName(g))))),
+        el("thead", {}, el("tr", {}, el("th", {}), ...[a, b].map((g) => el("th", {}, gemThumb(g, "gm-cmp-thumb"), gemName(g))))),
         el("tbody", {}, ...rows(a, b).map(([k, x, y]) => el("tr", {}, el("th", { text: k }), el("td", { text: String(x ?? "–") }), el("td", { text: String(y ?? "–") })))),
       ),
     );

@@ -608,3 +608,119 @@ html[lang="ar"] .gs-top h1 {
     margin-bottom: 14px;
   }
 }
+/* Gem cards with photos */
+.gm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.gm-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  text-align: start;
+  width: 100%;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.gm-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(35, 39, 31, 0.1);
+}
+.gm-thumb {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #ecebe4;
+}
+.gm-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+.gm-card:hover .gm-thumb img {
+  transform: scale(1.05);
+}
+.gm-thumb-none {
+  display: grid;
+  place-items: center;
+}
+.gm-thumb-none .gs-gem {
+  width: 40%;
+  height: 40%;
+}
+.gm-card-body {
+  display: block;
+  padding: 10px 12px 13px;
+}
+.gm-card h3 {
+  margin: 0 0 3px;
+  font-size: 15px;
+}
+.gm-card p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--sub);
+}
+.gm-hero {
+  margin: 4px 0 12px;
+}
+.gm-hero img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  background: #ecebe4;
+  border-radius: 12px;
+  display: block;
+}
+.gm-hero figcaption {
+  font-size: 11px;
+  color: var(--sub);
+  margin-top: 6px;
+  line-height: 1.4;
+}
+.gm-hero figcaption a {
+  color: inherit;
+}
+.gm-cmp-thumb {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  overflow: hidden;
+  vertical-align: middle;
+  margin-inline-end: 6px;
+}
+.gm-cmp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.gm-cmp-thumb.gm-thumb-none .gs-gem {
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 520px) {
+  .gm-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gm-card,
+  .gm-thumb img {
+    transition: none;
+  }
+  .gm-card:hover,
+  .gm-card:hover .gm-thumb img {
+    transform: none;
+  }
+}
