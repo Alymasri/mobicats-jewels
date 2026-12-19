@@ -120,8 +120,8 @@ export function footer(...lines) {
 }
 
 export const credits = () => lang === "ar"
-  ? 'مبني على مشاريع مفتوحة المصدر (MIT): <a href="https://github.com/shaarmander/mobicats-jewels">Mobicat’s Jewels</a> و<a href="https://github.com/cang-ge/gematlas">GemAtlas</a> و<a href="https://github.com/JacobiusMakes/diamond-mcp">diamond-mcp</a> و<a href="https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference">Jewelry Hallmark Reference</a> و<a href="https://github.com/ehsanwwe/diamond-shader-lab">Diamond Shader Lab</a>. للتثقيف العام فقط وليس تقييماً. افحص أي حجر حقيقي دائماً في مختبر أحجار.'
-  : 'Built on open-source (MIT) projects: <a href="https://github.com/shaarmander/mobicats-jewels">Mobicat’s Jewels</a>, <a href="https://github.com/cang-ge/gematlas">GemAtlas</a>, <a href="https://github.com/JacobiusMakes/diamond-mcp">diamond-mcp</a>, <a href="https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference">Jewelry Hallmark Reference</a> and <a href="https://github.com/ehsanwwe/diamond-shader-lab">Diamond Shader Lab</a>. General education only, not an appraisal. Always check a real stone with a gem lab.';
+  ? `مبني على برمجيات مفتوحة المصدر (<a href="${BASE}licenses.html">التراخيص</a>). للتثقيف العام فقط وليس تقييماً. افحص أي حجر حقيقي دائماً في مختبر أحجار.`
+  : `Built with open-source software (<a href="${BASE}licenses.html">licences</a>). General education only, not an appraisal. Always check a real stone with a gem lab.`;
 
 // Section photos (Higgsfield, illustrative). sizes: how wide the picture shows.
 export function photo(name, alt = "", cls = "", sizes = "(max-width: 700px) 100vw, 720px", eager = false) {

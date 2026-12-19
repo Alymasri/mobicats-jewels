@@ -63,10 +63,10 @@ const guide = el(
       "a",
       {
         class: "rs-credit",
-        href: "https://github.com/shaarmander/mobicats-jewels",
+        href: import.meta.env.BASE_URL + "licenses.html",
         target: "_blank",
         rel: "noopener",
-        text: "Built on Mobicat’s Jewels · MIT",
+        text: "Open-source licences",
       },
     ),
   ),
