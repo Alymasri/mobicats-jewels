@@ -856,3 +856,97 @@ html[lang="ar"] .gs-top h1 {
 }
 .gm-head-btns{display:flex;gap:8px;flex-wrap:wrap}
 .gm-tech{margin:10px 0 12px}
+/* Identify a stone */
+.fd-row {
+  margin: 12px 0;
+}
+.fd-row label {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.fd-row small {
+  color: var(--sub);
+  font-size: 12px;
+}
+.fd-chips {
+  flex-wrap: wrap;
+  overflow: visible;
+  margin: 0;
+}
+.fd-nums {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.fd-num {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  font: inherit;
+  color: inherit;
+}
+.fd-results {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+.fd-hit {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: start;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.fd-thumb {
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 9px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #ecebe4;
+}
+.fd-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fd-thumb .gs-gem {
+  width: 70%;
+  height: 70%;
+}
+.fd-hit-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12.5px;
+  color: var(--sub);
+}
+.fd-hit-text strong {
+  font-size: 14.5px;
+  color: var(--ink);
+}
+.fd-ok {
+  color: #2f6b3f;
+  font-weight: 600;
+}
+.fd-miss {
+  color: #8a5a12;
+}
+@media (max-width: 520px) {
+  .fd-nums {
+    grid-template-columns: 1fr;
+  }
+}
