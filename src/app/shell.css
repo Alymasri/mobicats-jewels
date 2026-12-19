@@ -724,3 +724,134 @@ html[lang="ar"] .gs-top h1 {
     transform: none;
   }
 }
+/* Gemology sections */
+.gy-h {
+  font: normal 21px/1.2 var(--serif);
+  margin: 20px 0 8px;
+}
+.gy-list {
+  margin: 0;
+  padding-inline-start: 18px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.gy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 8px;
+}
+.gy-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  text-align: start;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.gy-card:hover {
+  border-color: var(--accent);
+}
+.gy-thumb {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--accent-soft);
+  display: grid;
+  place-items: center;
+}
+.gy-thumb img,
+.gy-thumb .gy-svg,
+.gy-thumb svg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.gy-thumb svg text,
+.gy-thumb svg line {
+  display: none;
+}
+.gy-noimg {
+  color: var(--accent);
+  font-size: 22px;
+}
+.gy-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--sub);
+}
+.gy-card-text strong {
+  font-size: 13.5px;
+  color: var(--ink);
+}
+.gy-fig {
+  margin: 4px 0 10px;
+}
+.gy-fig img,
+.gy-fig svg {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+.gy-fig figcaption {
+  font-size: 11.5px;
+  color: var(--sub);
+  margin-top: 5px;
+}
+.gy-treats {
+  display: grid;
+  gap: 6px;
+}
+.gy-treat {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--card);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.gy-treat summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+}
+.gy-treat p {
+  margin: 6px 0 0;
+}
+.gy-common {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+}
+.gy-accept {
+  font-weight: 600;
+}
+.gy-note {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.gy-disc {
+  margin-top: 12px;
+}
+.gm-head-btns{display:flex;gap:8px;flex-wrap:wrap}

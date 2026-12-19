@@ -3,6 +3,7 @@ import { gemName, month } from "./i18n.js";
 import { careFor } from "./content/guides.js";
 import gems from "../data/gems.json";
 import { gemThumb, gemHero, hasPhoto } from "./gemphoto.js";
+import { gemSections, inclusionGuide } from "./gemology-ui.js";
 
 shell("gems");
 const app = document.getElementById("app");
@@ -70,7 +71,9 @@ app.append(
   pageBanner("gems", tr("Coloured gemstones laid out in rows on cream paper", "أحجار كريمة ملوّنة مصفوفة على ورق كريمي"), "50% 45%"),
   el("div", { class: "gm-head" },
     el("h2", { class: "gs-title", text: tr("Gemstones", "الأحجار الكريمة") }),
-    el("button", { class: "gs-btn ghost", type: "button", text: tr("Compare two gems", "قارن بين حجرين"), onclick: () => compare() })),
+    el("span", { class: "gm-head-btns" },
+      el("button", { class: "gs-btn ghost", type: "button", text: tr("Inclusion guide", "دليل الشوائب"), onclick: () => inclusionGuide() }),
+      el("button", { class: "gs-btn ghost", type: "button", text: tr("Compare two gems", "قارن بين حجرين"), onclick: () => compare() }))),
   el("p", { class: "gs-lead", text: tr("Tap any stone to see how tough it is, its colours, treatments, care and where it comes from.", "اضغط على أي حجر لتعرف مدى صلابته وألوانه ومعالجاته وطريقة العناية به ومن أين يأتي.") }),
   search,
   chips(filters, (f) => {
@@ -146,6 +149,7 @@ export function open(g) {
       [tr("Often imitated by", "يُقلَّد غالباً بـ"), g.simulants],
     ]),
     el("div", { class: `gm-care gm-care-${care.level}` }, el("strong", { text: tr("Care: ", "العناية: ") }), tr(care)),
+    ...gemSections(g),
     el(
       "details",
       { class: "gs-more" },
