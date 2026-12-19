@@ -1,4 +1,4 @@
-import { shell, el, sheet, footer, credits, BASE, tr, lang } from "./shell.js";
+import { shell, el, sheet, footer, credits, BASE, tr, lang, pageBanner } from "./shell.js";
 import * as C from "./dealer-calc.js";
 import gems from "../data/gems.json";
 import facts from "../data/diamond-facts.json";
@@ -76,6 +76,7 @@ for (const [id, label] of sections) {
   panes[id] = el("section", { role: "tabpanel", hidden: true });
 }
 app.append(
+  pageBanner("dealer", tr("A diamond parcel paper, loupe, tweezers and carat scale on a desk", "ورقة طرد ألماس وعدسة وملقط وميزان قيراط على مكتب"), "50% 55%"),
   el("h2", { class: "gs-title", text: tr("Dealer tools", "أدوات التاجر") }),
   el("p", { class: "gs-lead", text: tr("Quick calculators for the trade: prices in USD and AED with VAT, weight from measurements, melee parcels, your stone list and client quotes. Everything stays on this device.", "حاسبات سريعة للتجارة: الأسعار بالدولار والدرهم مع الضريبة، والوزن من القياسات، وطرود الميلي، وقائمة أحجارك، وعروض أسعار للعملاء. كل شيء يبقى على هذا الجهاز.") }),
   tabs,

@@ -183,6 +183,7 @@ html[lang="ar"] .dl-out dd.big {
   }
 }
 @media print {
+  .gs-banner,
   .gs-top,
   .gs-nav,
   .gs-title,

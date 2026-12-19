@@ -1,4 +1,4 @@
-import { shell, el, sheet, chips, footer, credits, BASE, tr, t, lang } from "./shell.js";
+import { shell, el, sheet, chips, footer, credits, BASE, tr, t, lang, pageBanner } from "./shell.js";
 import { cuts, styles, nonFaceted, bowtie } from "./content/cuts.js";
 import { reportFields, groups } from "./content/report.js";
 import { colourGuide, realGuide, careRules } from "./content/guides.js";
@@ -33,6 +33,7 @@ for (const [id, label] of sections) {
   panes[id] = el("section", { role: "tabpanel", hidden: true });
 }
 app.append(
+  pageBanner("learn", tr("An open notebook, a loupe and a tray of small gemstones", "دفتر مفتوح وعدسة مكبّرة وصينية أحجار صغيرة"), "50% 60%"),
   el("h2", { class: "gs-title", text: tr("Learn", "تعلّم") }),
   el("p", { class: "gs-lead", text: tr("Short, plain guides to gems: how they are cut, how they are graded, how to tell real from fake and how to look after them.", "أدلة قصيرة وواضحة عن الأحجار: كيف تُقطع، وكيف تُصنَّف، وكيف تميّز الحقيقي من المزيّف، وكيف تعتني بها.") }),
   tabs,

@@ -1,4 +1,4 @@
-import { shell, el, sheet, paragraphs, chips, footer, credits, BASE, tr, t, lang } from "./shell.js";
+import { shell, el, sheet, paragraphs, chips, footer, credits, BASE, tr, t, lang, pageBanner } from "./shell.js";
 import f from "../data/diamond-facts.json";
 import labs from "../data/labs.json";
 
@@ -24,6 +24,7 @@ for (const [id, label] of tabDefs) {
   panes[id] = el("section", { role: "tabpanel", hidden: true });
 }
 app.append(
+  pageBanner("diamonds", tr("A round brilliant diamond held in steel tweezers", "ألماسة مستديرة بين ملقط فولاذي"), "50% 42%"),
   el("h2", { class: "gs-title", text: tr("Diamond guide", "دليل الألماس") }),
   el("p", { class: "gs-lead", text: tr("Plain answers for buyers: how big a carat looks, how to check a certificate, and what the words mean.", "إجابات واضحة للمشترين: كم يبدو حجم القيراط، وكيف تتحقق من الشهادة، وماذا تعني المصطلحات.") }),
   tabs,

@@ -1,4 +1,4 @@
-import { shell, el, sheet, facts, paragraphs, chips, footer, credits, BASE, tr, t, lang } from "./shell.js";
+import { shell, el, sheet, facts, paragraphs, chips, footer, credits, BASE, tr, t, lang, pageBanner } from "./shell.js";
 import { gemName, month } from "./i18n.js";
 import { careFor } from "./content/guides.js";
 import gems from "../data/gems.json";
@@ -66,6 +66,7 @@ const grid = el("div", { class: "gs-grid" });
 const count = el("p", { class: "gs-count", role: "status" });
 
 app.append(
+  pageBanner("gems", tr("Coloured gemstones laid out in rows on cream paper", "أحجار كريمة ملوّنة مصفوفة على ورق كريمي"), "50% 45%"),
   el("div", { class: "gm-head" },
     el("h2", { class: "gs-title", text: tr("Gemstones", "الأحجار الكريمة") }),
     el("button", { class: "gs-btn ghost", type: "button", text: tr("Compare two gems", "قارن بين حجرين"), onclick: () => compare() })),
