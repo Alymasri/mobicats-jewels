@@ -137,6 +137,21 @@ export function open(g) {
         el("p", { class: "gs-small gs-muted", style: "margin:6px 0 0", text: wearText[g.wear][1] }),
       ),
     ),
+    el(
+      "details",
+      { class: "gs-more gm-tech", open: true },
+      el("summary", { text: t("technical") }),
+      facts([
+        [tr("Mineral family", "العائلة المعدنية"), g.family],
+        [tr("Chemical formula", "الصيغة الكيميائية"), g.formula],
+        [tr("Crystal system", "النظام البلوري"), g.crystal],
+        [tr("Specific gravity", "الكثافة النوعية"), g.sg],
+        [tr("Refractive index", "معامل الانكسار"), g.ri],
+        [tr("Pleochroism", "تعدد الألوان"), g.pleochroism],
+        [tr("Cause of colour", "سبب اللون"), g.colorCause],
+        [tr("Hardness note", "ملاحظة الصلابة"), g.hardnessNote],
+      ]),
+    ),
     lang === "ar" ? el("span", { class: "gs-note", text: t("englishOnly") }) : null,
     el("div", { lang: "en", dir: "ltr" }, paragraphs(g.story)),
     facts([
@@ -150,21 +165,6 @@ export function open(g) {
     ]),
     el("div", { class: `gm-care gm-care-${care.level}` }, el("strong", { text: tr("Care: ", "العناية: ") }), tr(care)),
     ...gemSections(g),
-    el(
-      "details",
-      { class: "gs-more" },
-      el("summary", { text: t("technical") }),
-      facts([
-        [tr("Mineral family", "العائلة المعدنية"), g.family],
-        [tr("Chemical formula", "الصيغة الكيميائية"), g.formula],
-        [tr("Crystal system", "النظام البلوري"), g.crystal],
-        [tr("Specific gravity", "الكثافة النوعية"), g.sg],
-        [tr("Refractive index", "معامل الانكسار"), g.ri],
-        [tr("Pleochroism", "تعدد الألوان"), g.pleochroism],
-        [tr("Cause of colour", "سبب اللون"), g.colorCause],
-        [tr("Hardness note", "ملاحظة الصلابة"), g.hardnessNote],
-      ]),
-    ),
     el(
       "div",
       { class: "gm-actions" },
