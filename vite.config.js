@@ -14,6 +14,7 @@ export default defineConfig({
         diamonds: resolve(__dirname, "diamonds.html"),
         reference: resolve(__dirname, "reference.html"),
         learn: resolve(__dirname, "learn.html"),
+        dealer: resolve(__dirname, "dealer.html"),
       },
     },
   },

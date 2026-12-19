@@ -12,6 +12,7 @@ const icons = {
   diamond: '<path d="M12 3l8 6-8 12-8-12z"/><path d="M4 9h16"/>',
   book: '<path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/>',
   learn: '<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11.5V16c3 2 7 2 10 0v-4.5"/>',
+  dealer: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h4v-3"/>',
 };
 export const navItems = [
   ["home", "home", ""],
@@ -19,6 +20,7 @@ export const navItems = [
   ["gems", "gems", "gems.html"],
   ["diamond", "diamonds", "diamonds.html"],
   ["learn", "learn", "learn.html"],
+  ["dealer", "dealer", "dealer.html"],
 ];
 
 export function el(tag, attrs = {}, ...kids) {

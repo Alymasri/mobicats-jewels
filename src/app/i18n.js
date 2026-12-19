@@ -29,6 +29,7 @@ const ui = {
   gems: ["Gems", "الأحجار"],
   diamonds: ["Diamonds", "الألماس"],
   learn: ["Learn", "تعلّم"],
+  dealer: ["Dealer", "التاجر"],
   reference: ["Reference", "مرجع"],
   appName: ["Gem Studio", "جِم ستوديو"],
   langBtn: ["العربية", "English"],
