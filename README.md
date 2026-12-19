@@ -8,9 +8,12 @@ One simple app for gems and jewellery, built from five open-source projects and 
 | Ring Studio | `ring.html` | Design a ring in four steps: style, stone, shape & size, metal; try it on | [Mobicat’s Jewels](https://github.com/shaarmander/mobicats-jewels) |
 | Gemstones | `gems.html` | 60 gemstones with everyday-wear rating, colours, treatments, origins | [GemAtlas](https://github.com/cang-ge/gematlas) + [Jewelry Hallmark Reference](https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference) |
 | Diamond guide | `diamonds.html` | Size by carat, how to check a grading report, lab-grown grading, 88 terms | [diamond-mcp](https://github.com/JacobiusMakes/diamond-mcp) |
+| Learn | `learn.html` | Every cut in 3D (ray-traced through real facets, any of 86 gems, size by carat and density), how to read a grading report line by line, colour and clarity, real vs imitation vs lab-grown, care, and a quiz | Cut models from Mobicat’s Jewels; facts from GIA and HRD Antwerp guides |
 | Quick reference | `reference.html` | Hallmark lookup (750, 925…), gold karats, birthstones, gem labs | [Jewelry Hallmark Reference](https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference) |
 
 **Ring Studio changes:** four guided steps instead of many panels, choices inside each step, expert tools behind **More options**, phone bottom sheet, summary step with try-on, copy link and save picture.
+
+**Languages:** English and Arabic (right-to-left), chosen with the button in the top bar. Long texts from the source projects (gem histories, the 88 diamond terms) are still in English.
 
 **Data:** the gem, diamond and reference data in `src/data/` were extracted from the projects above. GemAtlas photos were left out because not every image has its own licence record; stones are shown as colour swatches. Two diamond-mcp entries that promote its publisher were left out, along with its shop links.
 

@@ -512,3 +512,13 @@
     height: 22px;
   }
 }
+.rs-guide[lang="ar"],
+.rs-guide[lang="ar"] button,
+.rs-guide[lang="ar"] input {
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", sans-serif;
+}
+.rs-guide[lang="ar"] .rs-pane h2,
+.rs-guide[lang="ar"] .rs-name {
+  font-family: "Noto Naskh Arabic", "Amiri", "Geeza Pro", serif;
+  letter-spacing: 0;
+}

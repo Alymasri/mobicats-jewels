@@ -89,12 +89,13 @@ void main(){vLocal=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(po
 export const stoneFragment = `precision highp float;
 uniform vec3 uLocalCam;   // camera position in the stone's local space
 uniform float uHighlight;
+uniform vec3 uTint;       // body colour of the stone (white = colourless)
 varying vec3 vLocal;
 ${hullTraceGLSL}
 
 void main(){
  vec3 rd=normalize(vLocal-uLocalCam);
- vec3 col=traceDiamondHDR(uLocalCam,rd);
+ vec3 col=traceDiamondHDR(uLocalCam,rd)*uTint;
  vec3 base=col/(1.+col);                          // facet detail, always < 1
  float l=dot(col,vec3(.299,.587,.114));
  vec3 glint=col*smoothstep(1.,4.,l)*uHighlight;   // HDR glints for bloom / lens flare

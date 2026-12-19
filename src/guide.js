@@ -3,16 +3,19 @@
 // keeps working) into four plain steps and hides expert controls behind
 // "More options".
 import "./guide.css";
+import { tr, lang } from "./app/i18n.js";
+// The 3D page keeps a left-to-right layout; only the guide panel turns right-to-left in Arabic.
+document.documentElement.dir = "ltr";
 
 const $ = (id) => document.getElementById(id);
 const body = document.body;
 
 const steps = [
-  { id: "style", label: "Style", title: "Choose a style", hint: "Pick the shape of the setting. You can change it any time." },
-  { id: "stone", label: "Stone", title: "Choose your stone", hint: "Tap a colour, or search all 86 gemstones." },
-  { id: "cut", label: "Shape", title: "Shape and size", hint: "Pick how the main stone is cut, then set its size." },
-  { id: "metal", label: "Metal", title: "Choose the metal", hint: "Gold, rose gold, platinum and more." },
-  { id: "done", label: "Done", title: "Your ring", hint: "Turn it, try it on, or share it." },
+  { id: "style", label: tr("Style", "التصميم"), title: tr("Choose a style", "اختر التصميم"), hint: tr("Pick the shape of the setting. You can change it any time.", "اختر شكل التركيبة. يمكنك تغييره في أي وقت.") },
+  { id: "stone", label: tr("Stone", "الحجر"), title: tr("Choose your stone", "اختر حجرك"), hint: tr("Tap a colour, or search all 86 gemstones.", "اضغط على لون، أو ابحث بين 86 حجراً.") },
+  { id: "cut", label: tr("Shape", "الشكل"), title: tr("Shape and size", "الشكل والحجم"), hint: tr("Set the size of the main stone, then pick how it is cut.", "حدّد حجم الحجر الرئيسي، ثم اختر طريقة قَطعه.") },
+  { id: "metal", label: tr("Metal", "المعدن"), title: tr("Choose the metal", "اختر المعدن"), hint: tr("Gold, rose gold, platinum and more.", "ذهب أصفر، ذهب وردي، بلاتين والمزيد.") },
+  { id: "done", label: tr("Done", "تم"), title: tr("Your ring", "خاتمك"), hint: tr("Turn it, try it on, or share it.", "أدِره، جرّبه على يدك، أو شاركه.") },
 ];
 
 function el(tag, attrs = {}, ...kids) {
@@ -33,16 +36,16 @@ brand.replaceChildren(
     "a",
     { class: "rs-brand", href: import.meta.env.BASE_URL, "aria-label": "Back to Gem Studio home" },
     el("span", { class: "rs-mark brand-mark", "aria-hidden": "true" }),
-    el("div", {}, el("h1", { text: "Ring Studio" }), el("small", { text: "‹ Gem Studio home" })),
+    el("div", {}, el("h1", { text: "Ring Studio" }), el("small", { text: tr("‹ Gem Studio home", "› الرئيسية") })),
   ),
 );
 
 // ---------- Guide card ----------
 const tabs = el("ol", { class: "rs-steps", role: "tablist", "aria-label": "Design steps" });
 const panes = el("div", { class: "rs-panes" });
-const back = el("button", { class: "rs-back", type: "button", text: "Back" });
-const next = el("button", { class: "rs-next", type: "button", text: "Next" });
-const more = el("button", { class: "rs-more", type: "button", "aria-pressed": "false", text: "More options" });
+const back = el("button", { class: "rs-back", type: "button", text: tr("Back", "رجوع") });
+const next = el("button", { class: "rs-next", type: "button", text: tr("Next", "التالي") });
+const more = el("button", { class: "rs-more", type: "button", "aria-pressed": "false", text: tr("More options", "خيارات أكثر") });
 const sheetToggle = el("button", { class: "rs-grip", type: "button", "aria-label": "Show or hide the design steps", "aria-expanded": "true" });
 
 const guide = el(
@@ -105,21 +108,21 @@ const move = (id, pane) => {
 move("settings", "style");
 const profile = document.querySelector(".profile-row");
 if (profile) {
-  profile.querySelector(".caption").textContent = "Band thickness";
+  profile.querySelector(".caption").textContent = tr("Band thickness", "سماكة الحلقة");
   move(profile, "style");
 }
 
 // 2. Stone
 const target = $("stone-target");
 if (target) {
-  target.querySelector('[data-target="center"]').textContent = "Main stone";
-  target.querySelector('[data-target="accent"]').textContent = "Side stones";
+  target.querySelector('[data-target="center"]').textContent = tr("Main stone", "الحجر الرئيسي");
+  target.querySelector('[data-target="accent"]').textContent = tr("Side stones", "الأحجار الجانبية");
   target.classList.add("rs-target");
   move(target, "stone");
 }
 move("quick-gems", "stone");
 move(".library .search", "stone");
-$("gem-search").placeholder = "Search gemstones, e.g. sapphire";
+$("gem-search").placeholder = tr("Search gemstones, e.g. sapphire", "ابحث عن حجر، مثل sapphire");
 move("gem-list", "stone");
 move("gem-count", "stone");
 
@@ -128,10 +131,10 @@ move("cut-grid", "cut");
 const caratLabel = document.querySelector('label[for="carat"]');
 const sizeBox = el("div", { class: "rs-size" });
 if (caratLabel) {
-  caratLabel.firstChild.textContent = "Main stone size ";
+  caratLabel.firstChild.textContent = tr("Main stone size ", "حجم الحجر الرئيسي ");
   sizeBox.append(caratLabel, $("carat"));
 }
-sizeBox.append(el("p", { class: "rs-hint rs-small", text: "Carat is weight. 1 ct is about the size of a 6.5 mm round diamond." }));
+sizeBox.append(el("p", { class: "rs-hint rs-small", text: tr("Carat is weight. 1 ct is about the size of a 6.5 mm round diamond.", "القيراط وزن. القيراط الواحد يقارب ألماسة مستديرة قطرها 6.5 ملم.") }));
 paneById.cut.querySelector(".rs-hint").after(sizeBox);
 
 // 4. Metal
@@ -141,43 +144,47 @@ move("metal-name", "metal");
 // 5. Done: summary and actions
 const summaryName = el("p", { class: "rs-name" });
 const summaryList = el("dl", { class: "rs-summary" });
-const actTry = el("button", { type: "button", class: "rs-primary", text: "Try it on with your camera" });
-const actShare = el("button", { type: "button", text: "Copy link to this ring" });
-const actSave = el("button", { type: "button", text: "Save a picture" });
+const actTry = el("button", { type: "button", class: "rs-primary", text: tr("Try it on with your camera", "جرّبه على يدك بالكاميرا") });
+const actShare = el("button", { type: "button", text: tr("Copy link to this ring", "انسخ رابط هذا الخاتم") });
+const actSave = el("button", { type: "button", text: tr("Save a picture", "احفظ صورة") });
 const actStatus = el("small", { class: "rs-status", role: "status" });
 paneById.done.append(summaryName, summaryList, el("div", { class: "rs-actions" }, actTry, actShare, actSave), actStatus);
 actTry.onclick = () => $("try-on").click();
 actShare.onclick = () => {
   $("share-toggle").click();
-  actStatus.textContent = "Link copied. Paste it anywhere to share this exact ring.";
+  actStatus.textContent = tr("Link copied. Paste it anywhere to share this exact ring.", "تم نسخ الرابط. الصقه في أي مكان لمشاركة هذا الخاتم.");
 };
 actSave.onclick = () => {
   $("save-image").click();
-  actStatus.textContent = "Preparing your picture…";
+  actStatus.textContent = tr("Preparing your picture…", "جارٍ تجهيز الصورة…");
 };
 new MutationObserver(() => {
   const t = $("save-feedback").textContent;
-  if (t) actStatus.textContent = t === "Image ready." ? "Picture saved to your downloads." : t;
+  if (t) actStatus.textContent = t === "Image ready." ? tr("Picture saved to your downloads.", "حُفظت الصورة في التنزيلات.") : t;
 }).observe($("save-feedback"), { childList: true, characterData: true, subtree: true });
 
 // "More options": expert tools
 const proBox = el("div", { class: "rs-pro" });
-const bandBtn = el("button", { type: "button", text: "Shape the band" });
-const lightBtn = el("button", { type: "button", text: "Lighting" });
-const lensBtn = el("button", { type: "button", text: "Camera & sparkle" });
+const bandBtn = el("button", { type: "button", text: tr("Shape the band", "شكّل الحلقة") });
+const lightBtn = el("button", { type: "button", text: tr("Lighting", "الإضاءة") });
+const lensBtn = el("button", { type: "button", text: tr("Camera & sparkle", "الكاميرا والبريق") });
 bandBtn.onclick = () => $("band-open").click();
 lightBtn.onclick = () => $("light-toggle").click();
 lensBtn.onclick = () => $("lens-toggle").click();
-proBox.append(el("span", { class: "caption", text: "More options" }), el("div", { class: "rs-pro-btns" }, bandBtn, lightBtn, lensBtn));
+proBox.append(el("span", { class: "caption", text: tr("More options", "خيارات أكثر") }), el("div", { class: "rs-pro-btns" }, bandBtn, lightBtn, lensBtn));
 guide.querySelector(".rs-extra").before(proBox);
 more.onclick = () => {
   const on = !body.classList.contains("rs-pro-on");
   body.classList.toggle("rs-pro-on", on);
   more.setAttribute("aria-pressed", String(on));
-  more.textContent = on ? "Fewer options" : "More options";
+  more.textContent = on ? tr("Fewer options", "خيارات أقل") : tr("More options", "خيارات أكثر");
 };
 
 body.classList.add("rs-guided");
+if (lang === "ar") {
+  guide.dir = "rtl";
+  guide.lang = "ar";
+}
 
 // ---------- Step navigation ----------
 let current = 0;
@@ -191,7 +198,7 @@ function go(i) {
   }
   for (const p of panes.children) p.hidden = p.dataset.pane !== id;
   back.disabled = current === 0;
-  next.textContent = current === steps.length - 2 ? "Finish" : current === steps.length - 1 ? "Start again" : "Next";
+  next.textContent = current === steps.length - 2 ? tr("Finish", "إنهاء") : current === steps.length - 1 ? tr("Start again", "ابدأ من جديد") : tr("Next", "التالي");
   if (id === "stone") {
     try {
       $("gem-search").dispatchEvent(new Event("input"));
@@ -256,11 +263,11 @@ function refresh() {
   summaryName.textContent = v("design-title");
   summaryList.replaceChildren(
     ...[
-      ["Style", values.style],
-      ["Stone", centerGem],
-      ["Shape", v("cut-name")],
-      ["Size", $("carat-v")?.value || ""],
-      ["Metal", values.metal],
+      [tr("Style", "التصميم"), values.style],
+      [tr("Stone", "الحجر"), centerGem],
+      [tr("Shape", "الشكل"), v("cut-name")],
+      [tr("Size", "الحجم"), $("carat-v")?.value || ""],
+      [tr("Metal", "المعدن"), values.metal],
     ].flatMap(([a, b]) => [el("dt", { text: a }), el("dd", { text: b })]),
   );
 }

@@ -13,6 +13,7 @@ export default defineConfig({
         gems: resolve(__dirname, "gems.html"),
         diamonds: resolve(__dirname, "diamonds.html"),
         reference: resolve(__dirname, "reference.html"),
+        learn: resolve(__dirname, "learn.html"),
       },
     },
   },

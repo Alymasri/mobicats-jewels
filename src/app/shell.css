@@ -486,3 +486,105 @@ details.gs-more summary {
 .rf-now {
   outline: 2px solid var(--accent);
 }
+
+/* Language */
+.gs-lang {
+  margin-inline-start: auto;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  font-size: 13px;
+  font-weight: 600;
+}
+html[lang="ar"] body,
+html[lang="ar"] button,
+html[lang="ar"] input {
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", sans-serif;
+}
+html[lang="ar"] .gs-title,
+html[lang="ar"] .gs-h,
+html[lang="ar"] .gs-sheet-head h2,
+html[lang="ar"] .home-tile h3,
+html[lang="ar"] .dm-ct {
+  font-family: "Noto Naskh Arabic", "Amiri", "Geeza Pro", serif;
+  letter-spacing: 0;
+}
+html[lang="ar"] .gs-top h1 {
+  letter-spacing: 0;
+}
+[dir="rtl"] .gs-steps li,
+[dir="rtl"] .dm-steps {
+  padding-left: 0;
+  padding-right: 20px;
+}
+.gs-note {
+  font-size: 12px;
+  color: var(--sub);
+  background: #eeeee6;
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: inline-block;
+  margin: 4px 0 10px;
+}
+
+/* Gems extras */
+.gm-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.gm-care {
+  margin: 4px 0 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.gm-care-ok {
+  background: #dfeadb;
+}
+.gm-care-care {
+  background: #f3e7cf;
+}
+.gm-care-avoid {
+  background: #f3dcd6;
+}
+.gm-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.gm-pickers {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  align-items: center;
+  margin: 8px 0 12px;
+}
+.ln-select {
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #fdfcf6;
+  padding: 0 10px;
+  min-width: 0;
+  width: 100%;
+}
+.gm-cmp th[scope],
+.gm-cmp tbody th {
+  color: var(--sub);
+  font-weight: 600;
+  font-size: 12.5px;
+  width: 24%;
+}
+.gm-cmp td {
+  font-size: 13.5px;
+}
+[dir="rtl"] .gs-table th,
+[dir="rtl"] .gs-table td {
+  text-align: right;
+}

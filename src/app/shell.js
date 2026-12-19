@@ -1,5 +1,7 @@
 // Shared top bar, bottom navigation, helpers and detail sheet for Gem Studio pages.
 import "./shell.css";
+import { t, tr, lang, setLang } from "./i18n.js";
+export { t, tr, lang };
 
 export const BASE = import.meta.env.BASE_URL;
 
@@ -9,13 +11,14 @@ const icons = {
   gems: '<path d="M6 4h12l3 5-9 11L3 9z"/><path d="M3 9h18M9 4l3 16 3-16"/>',
   diamond: '<path d="M12 3l8 6-8 12-8-12z"/><path d="M4 9h16"/>',
   book: '<path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/>',
+  learn: '<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11.5V16c3 2 7 2 10 0v-4.5"/>',
 };
 export const navItems = [
-  ["home", "Home", ""],
-  ["ring", "Ring", "ring.html"],
-  ["gems", "Gems", "gems.html"],
-  ["diamond", "Diamonds", "diamonds.html"],
-  ["book", "Reference", "reference.html"],
+  ["home", "home", ""],
+  ["ring", "ring", "ring.html"],
+  ["gems", "gems", "gems.html"],
+  ["diamond", "diamonds", "diamonds.html"],
+  ["learn", "learn", "learn.html"],
 ];
 
 export function el(tag, attrs = {}, ...kids) {
@@ -36,7 +39,8 @@ export function shell(current) {
   const top = el(
     "header",
     { class: "gs-top" },
-    el("a", { href: BASE, "aria-label": "Gem Studio home" }, el("span", { class: "gs-mark" }), el("h1", { text: "Gem Studio" })),
+    el("a", { href: BASE, "aria-label": t("appName") }, el("span", { class: "gs-mark" }), el("h1", { text: t("appName") })),
+    el("button", { class: "gs-lang", type: "button", lang: lang === "ar" ? "en" : "ar", text: t("langBtn"), onclick: () => setLang(lang === "ar" ? "en" : "ar") }),
   );
   const nav = el("nav", { class: "gs-nav", "aria-label": "Sections" });
   for (const [icon, label, href] of navItems) {
@@ -45,7 +49,7 @@ export function shell(current) {
         "a",
         { href: BASE + href, "aria-current": icon === current ? "page" : null },
         el("span", { html: `<svg viewBox="0 0 24 24" aria-hidden="true">${icons[icon]}</svg>` }),
-        label,
+        t(label),
       ),
     );
   }
@@ -62,7 +66,7 @@ export function sheet(title, ...content) {
   };
   const onKey = (e) => e.key === "Escape" && close();
   const last = document.activeElement;
-  const closeBtn = el("button", { class: "gs-close", "aria-label": "Close", text: "×", onclick: close });
+  const closeBtn = el("button", { class: "gs-close", "aria-label": t("close"), text: "×", onclick: close });
   const wrap = el(
     "div",
     { class: "gs-sheet", role: "dialog", "aria-modal": "true", "aria-label": title, onclick: (e) => e.target === wrap && close() },
@@ -113,5 +117,6 @@ export function footer(...lines) {
   return el("footer", { class: "gs-foot" }, ...lines.map((l) => el("p", { html: l })));
 }
 
-export const credits =
-  'Built on open-source (MIT) projects: <a href="https://github.com/shaarmander/mobicats-jewels">Mobicat’s Jewels</a>, <a href="https://github.com/cang-ge/gematlas">GemAtlas</a>, <a href="https://github.com/JacobiusMakes/diamond-mcp">diamond-mcp</a>, <a href="https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference">Jewelry Hallmark Reference</a> and <a href="https://github.com/ehsanwwe/diamond-shader-lab">Diamond Shader Lab</a>. General education only, not an appraisal. Always check a real stone with a gem lab.';
+export const credits = () => lang === "ar"
+  ? 'مبني على مشاريع مفتوحة المصدر (MIT): <a href="https://github.com/shaarmander/mobicats-jewels">Mobicat’s Jewels</a> و<a href="https://github.com/cang-ge/gematlas">GemAtlas</a> و<a href="https://github.com/JacobiusMakes/diamond-mcp">diamond-mcp</a> و<a href="https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference">Jewelry Hallmark Reference</a> و<a href="https://github.com/ehsanwwe/diamond-shader-lab">Diamond Shader Lab</a>. للتثقيف العام فقط وليس تقييماً. افحص أي حجر حقيقي دائماً في مختبر أحجار.'
+  : 'Built on open-source (MIT) projects: <a href="https://github.com/shaarmander/mobicats-jewels">Mobicat’s Jewels</a>, <a href="https://github.com/cang-ge/gematlas">GemAtlas</a>, <a href="https://github.com/JacobiusMakes/diamond-mcp">diamond-mcp</a>, <a href="https://github.com/Gradient-Flow-Lab/jewelry-hallmark-reference">Jewelry Hallmark Reference</a> and <a href="https://github.com/ehsanwwe/diamond-shader-lab">Diamond Shader Lab</a>. General education only, not an appraisal. Always check a real stone with a gem lab.';

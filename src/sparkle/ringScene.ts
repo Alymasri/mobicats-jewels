@@ -119,6 +119,7 @@ export function createRingScene(
     uHighlight: { value: FALLBACK.highlight },
     uPlaneCount: { value: 0 },
     uPlanes: { value: new Float32Array(MAX_PLANES * 4) },
+    uTint: { value: new THREE.Color(1, 1, 1) },
   };
   const stone = new THREE.ShaderMaterial({
     vertexShader: stoneVertex,

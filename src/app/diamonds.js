@@ -1,4 +1,4 @@
-import { shell, el, sheet, paragraphs, chips, footer, credits, BASE } from "./shell.js";
+import { shell, el, sheet, paragraphs, chips, footer, credits, BASE, tr, t, lang } from "./shell.js";
 import f from "../data/diamond-facts.json";
 import labs from "../data/labs.json";
 
@@ -7,10 +7,10 @@ const app = document.getElementById("app");
 
 const panes = {};
 const tabDefs = [
-  ["size", "Size by carat"],
-  ["report", "Check a report"],
-  ["terms", "Diamond A–Z"],
-  ["lab", "Lab-grown"],
+  ["size", tr("Size by carat", "الحجم حسب القيراط")],
+  ["report", tr("Check a report", "تحقّق من تقرير")],
+  ["terms", tr("Diamond A–Z", "مصطلحات الألماس")],
+  ["lab", tr("Lab-grown", "المصنّع مخبرياً")],
 ];
 const tabs = el("div", { class: "gs-tabs", role: "tablist" });
 function show(id) {
@@ -24,16 +24,16 @@ for (const [id, label] of tabDefs) {
   panes[id] = el("section", { role: "tabpanel", hidden: true });
 }
 app.append(
-  el("h2", { class: "gs-title", text: "Diamond guide" }),
-  el("p", { class: "gs-lead", text: "Plain answers for buyers: how big a carat looks, how to check a certificate, and what the words mean." }),
+  el("h2", { class: "gs-title", text: tr("Diamond guide", "دليل الألماس") }),
+  el("p", { class: "gs-lead", text: tr("Plain answers for buyers: how big a carat looks, how to check a certificate, and what the words mean.", "إجابات واضحة للمشترين: كم يبدو حجم القيراط، وكيف تتحقق من الشهادة، وماذا تعني المصطلحات.") }),
   tabs,
   ...Object.values(panes),
-  footer("Diamond facts and terms: diamond-mcp (MIT), sourced and dated by its authors. Sizes are typical, not exact. " + credits),
+  footer(tr("Diamond facts and terms: diamond-mcp (MIT), sourced and dated by its authors. Sizes are typical, not exact. ", "معلومات ومصطلحات الألماس: diamond-mcp (MIT) بمصادر وتواريخ من مؤلفيه. الأحجام تقريبية وليست دقيقة. ") + credits()),
 );
 
 // ---------- Size by carat ----------
 {
-  const shapes = { round: "Round", oval: "Oval", emerald: "Emerald" };
+  const shapes = { round: tr("Round", "مستدير"), oval: tr("Oval", "بيضاوي"), emerald: tr("Emerald", "زمرد") };
   let shape = "round";
   let ct = 1;
   const out = el("div", { class: "dm-size-out" });
@@ -50,8 +50,8 @@ app.append(
     const L = a.length * k, W = a.width * k;
     label.textContent = ct.toFixed(2) + " ct";
     out.replaceChildren(
-      el("p", { class: "dm-mm" }, el("strong", { text: shape === "round" ? `${L.toFixed(1)} mm across` : `${L.toFixed(1)} × ${W.toFixed(1)} mm` })),
-      el("p", { class: "gs-small gs-muted", text: `About ${(L / 10).toFixed(2)} cm long. Twice the carats is only about 26% bigger across, because the extra weight goes into depth too.` }),
+      el("p", { class: "dm-mm" }, el("strong", { text: shape === "round" ? tr(`${L.toFixed(1)} mm across`, `قطره ${L.toFixed(1)} ملم`) : `${L.toFixed(1)} × ${W.toFixed(1)} mm` })),
+      el("p", { class: "gs-small gs-muted", text: tr(`About ${(L / 10).toFixed(2)} cm long. Twice the carats is only about 26% bigger across, because the extra weight goes into depth too.`, `نحو ${(L / 10).toFixed(2)} سم. ضعف القيراط أكبر بنحو 26% فقط في القطر، لأن الوزن الإضافي يذهب إلى العمق أيضاً.`) }),
     );
     // Drawn to scale: 1 mm = 12 px, next to a 1 ct round for comparison.
     const s = 12, ref = f.faceup.anchors.round.length;
@@ -73,10 +73,10 @@ app.append(
       shape = s;
       update();
     }),
-    el("div", { class: "gs-card gs-pad dm-size" }, el("div", { class: "dm-row" }, el("span", { text: "Carat weight" }), label), slider, out),
+    el("div", { class: "gs-card gs-pad dm-size" }, el("div", { class: "dm-row" }, el("span", { text: tr("Carat weight", "الوزن بالقيراط") }), label), slider, out),
     draw,
     el("p", { class: "gs-small gs-muted", text: f.faceup.note }),
-    el("a", { class: "gs-btn ghost", href: BASE + "ring.html", text: "See it on a ring in 3D →" }),
+    el("a", { class: "gs-btn ghost", href: BASE + "learn.html#cuts", text: tr("See every cut in 3D →", "شاهد كل القَطعات مجسّمة ←") }),
   );
   update();
 }
@@ -95,21 +95,22 @@ app.append(
   const verifyLabs = [
     card(
       "HRD Antwerp",
-      "Enter the report number under “Find diamond grading report”. HRD keeps reports online for ten years; for older ones, contact the lab.",
+      tr("Enter the report number under “Find diamond grading report”. HRD keeps reports online for ten years; for older ones, contact the lab.", "أدخل رقم التقرير في خانة «Find diamond grading report». يحتفظ HRD بالتقارير على الإنترنت عشر سنوات، وللأقدم تواصل مع المختبر."),
       "https://my.hrdantwerp.com/",
-      "Check a report on HRD ↗",
+      tr("Check a report on HRD ↗", "تحقّق من تقرير على HRD ↗"),
     ),
-    ...Object.entries(v.labs).map(([k, l]) => card(k, l.full_name, l.verify_url, "Check a report on " + k + " ↗")),
+    ...Object.entries(v.labs).map(([k, l]) => card(k, l.full_name, l.verify_url, tr("Check a report on ", "تحقّق من تقرير على ") + k + " ↗")),
   ];
   const others = labs
     .filter((l) => !v.labs[l.name] && l.website)
     .map((l) => el("li", {}, el("a", { href: l.website, target: "_blank", rel: "noopener", text: `${l.name}` }), el("span", { class: "gs-muted", text: " · " + l.full_name })));
   panes.report.append(
-    el("h2", { class: "gs-h", style: "margin-top:4px", text: "Check on the lab’s own website" }),
+    el("h2", { class: "gs-h", style: "margin-top:4px", text: tr("Check on the lab’s own website", "تحقّق في موقع المختبر نفسه") }),
     el("div", { class: "gs-grid" }, ...verifyLabs),
-    el("div", { class: "gs-card gs-pad", style: "margin-top:16px" }, el("h3", { style: "margin-top:0", text: "Three checks before you trust a certificate" }), el("ol", { class: "dm-steps" }, ...v.checklist.map((c) => el("li", { text: c })))),
-    el("h2", { class: "gs-h", text: "Other gem labs" }),
-    el("p", { class: "gs-small gs-muted", text: "Use each lab’s own site to look up its reports." }),
+    el("div", { class: "gs-card gs-pad", style: "margin-top:16px" }, el("h3", { style: "margin-top:0", text: tr("Three checks before you trust a certificate", "ثلاث خطوات قبل أن تثق بالشهادة") }), el("ol", { class: "dm-steps" }, ...(lang === "ar" ? ["تحقّق من رقم التقرير في موقع المختبر نفسه، لا من صورة شاشة ولا من ملف PDF من البائع.", "طابِق النقش على حزام الحجر مع رقم التقرير إن كان الحجر منقوشاً.", "طابِق القياسات والوزن في التقرير مع الحجر الذي أمامك."] : v.checklist).map((c) => el("li", { text: c })))),
+    el("a", { class: "gs-btn ghost", style: "margin-top:12px", href: BASE + "learn.html#report", text: tr("How to read a report, line by line →", "كيف تقرأ التقرير سطراً بسطر ←") }),
+    el("h2", { class: "gs-h", text: tr("Other gem labs", "مختبرات أحجار أخرى") }),
+    el("p", { class: "gs-small gs-muted", text: tr("Use each lab’s own site to look up its reports.", "استخدم موقع كل مختبر للبحث عن تقاريره.") }),
     el("ul", { class: "dm-list" }, ...others),
     el("p", { class: "gs-small gs-muted", text: v.never_claim }),
   );
@@ -119,7 +120,7 @@ app.append(
 {
   const lg = f.labGrown;
   panes.lab.append(
-    el("p", { class: "gs-lead", text: "Who grades lab-grown diamonds, and how. This changes often, so each lab’s own site is the final word." }),
+    el("p", { class: "gs-lead", text: tr("Who grades lab-grown diamonds, and how. This changes often, so each lab’s own site is the final word.", "من يصنّف الألماس المصنّع مخبرياً وكيف. يتغيّر هذا كثيراً، لذا فموقع كل مختبر هو المرجع النهائي.") }),
     ...lg.items.map((i) =>
       el(
         "div",
@@ -153,7 +154,7 @@ async function loadTerms() {
     const items = terms.filter(
       (t) => (cat === "All" || t.category === cat) && (!q || (t.term + " " + t.definition).toLowerCase().includes(q)),
     );
-    count.textContent = `${items.length} terms`;
+    count.textContent = tr(`${items.length} terms`, `${items.length} مصطلحاً (بالإنجليزية)`);
     list.replaceChildren(
       ...items.map((t) =>
         el(
@@ -171,7 +172,7 @@ async function loadTerms() {
       el("span", { "aria-hidden": "true", text: "⌕" }),
       el("input", {
         type: "search",
-        placeholder: "Search, e.g. fluorescence, VS1, halo",
+        placeholder: tr("Search, e.g. fluorescence, VS1, halo", "ابحث، مثل fluorescence أو VS1"),
         "aria-label": "Search diamond terms",
         oninput: (e) => {
           q = e.target.value.trim().toLowerCase();
@@ -217,7 +218,7 @@ function openTerm(t, terms) {
       ? el(
           "details",
           { class: "gs-more" },
-          el("summary", { text: "Sources" }),
+          el("summary", { text: t("sources") }),
           el(
             "ul",
             { class: "gs-small" },
