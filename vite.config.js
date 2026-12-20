@@ -15,6 +15,7 @@ export default defineConfig({
         reference: resolve(__dirname, "reference.html"),
         learn: resolve(__dirname, "learn.html"),
         dealer: resolve(__dirname, "dealer.html"),
+        identify: resolve(__dirname, "identify.html"),
       },
     },
   },
